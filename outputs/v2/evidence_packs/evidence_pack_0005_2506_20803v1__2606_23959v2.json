@@ -1,0 +1,164 @@
+{
+  "calibration": {
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "confidence_bucket": "exploratory",
+    "empirical_p_value": 0.1304,
+    "fdr_q_value": 1.0,
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.1304,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9111
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.1304,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9111
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.1111,
+        "mean_score": 0.4798,
+        "n": 44,
+        "null_percentile": 0.9318
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.1304,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9111
+      },
+      "year_matched": {
+        "empirical_p_value": 0.1304,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9111
+      }
+    },
+    "null_percentile": 0.9111
+  },
+  "candidate": {
+    "bridge_mechanisms": [
+      "ai_methods:agentic_systems",
+      "ai_methods:embedding_retrieval",
+      "ai_methods:hypothesis_validation",
+      "evaluation:baseline_comparison"
+    ],
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "cluster_distance": 0.3333,
+    "confidence_bucket": "exploratory",
+    "descriptor_overlap": [],
+    "empirical_p_value": 0.1304,
+    "fdr_q_value": 1.0,
+    "index_scores": {
+      "equation_descriptor": 0.0,
+      "materials_property": 0.0,
+      "mechanism_embedding": 0.5714,
+      "topic_citation": 0.0428
+    },
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.1304,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9111
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.1304,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9111
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.1111,
+        "mean_score": 0.4798,
+        "n": 44,
+        "null_percentile": 0.9318
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.1304,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9111
+      },
+      "year_matched": {
+        "empirical_p_value": 0.1304,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9111
+      }
+    },
+    "materials_overlap": [],
+    "mechanism_similarity": 0.5714,
+    "null_percentile": 0.9111,
+    "rationale": "Topic distance is 0.95, cluster distance is 0.33, and shared mechanism tags include agentic systems, embedding retrieval, hypothesis validation, baseline comparison. V2 index scores: topic=0.04, mechanism=0.57, descriptor=0.00, materials=0.00.",
+    "score": 0.5362,
+    "source_clusters": [
+      "ai_methods",
+      "evaluation"
+    ],
+    "source_id": "2506_20803v1",
+    "target_clusters": [
+      "ai_methods",
+      "evaluation",
+      "physics_mechanism"
+    ],
+    "target_id": "2606_23959v2",
+    "topic_distance": 0.947
+  },
+  "counter_evidence": [
+    "No equation/descriptor overlap was found in the local text sample.",
+    "The local FDR estimate is high, so this should be treated as exploratory."
+  ],
+  "descriptor_table": {
+    "bridge_mechanisms": [
+      "agentic systems",
+      "embedding retrieval",
+      "hypothesis validation",
+      "baseline comparison"
+    ],
+    "descriptor_overlap": [],
+    "materials_overlap": []
+  },
+  "pack_id": "evidence_pack_0005_2506_20803v1__2606_23959v2",
+  "retrieval_context": {
+    "equation_descriptor": [],
+    "materials_property": [],
+    "mechanism_embedding": [
+      {
+        "matched_terms": [
+          "agentic systems"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "Recent efforts have built LLM-powered agentic systems to propose novel drug repurposing and treatment targets (Ghareeb et al., 2025, Gottweis et al., 2025), develop new efficient matrix multiplication algorithms and optimal constructs for open mathematical problems (Novikov et al., 2025), and end-to-end produce full research papers on AI topics (Lu et al., 2024, Yamada et al., 2025).",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      }
+    ],
+    "topic_citation": [
+      {
+        "matched_terms": [
+          "after",
+          "between",
+          "same"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "Comparing the review scores of the same ideas before and after execution, the scores of the LLM-generated ideas decrease significantly more than expert-written ideas on all evaluation metrics (novelty, excitement, effectiveness, and overall; p < 0.05), closing the gap between LLM and human ideas observed at the ideation stage.",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      },
+      {
+        "matched_terms": [
+          "experiments",
+          "language",
+          "not"
+        ],
+        "paper_id": "2606_23959v2",
+        "snippet": "Our experiments demonstrate that this leads to improvements not only on informal-formal retrieval tasks but also on MELD, which only contains natural language statements.",
+        "title": "Does My Embedding Reflect That A = B? Evaluating"
+      }
+    ]
+  },
+  "source_id": "2506_20803v1",
+  "target_id": "2606_23959v2",
+  "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: The Ideation\u2013Execution Gap: Execution Outcomes\nTarget system/paper: Does My Embedding Reflect That A = B? Evaluating\nBridge mechanisms: agentic systems, embedding retrieval, hypothesis validation, baseline comparison\nDescriptor overlap: none found\nMaterials/property overlap: none found\nCalibration: p=0.1304, q=1.0, percentile=0.9111, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+}

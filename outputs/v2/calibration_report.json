@@ -1,0 +1,8 @@
+{
+  "confidence_buckets": {
+    "exploratory": 45
+  },
+  "median_null_percentile": 0.5111,
+  "median_q_value": 1.0,
+  "total_candidates": 45
+}

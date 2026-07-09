@@ -1,0 +1,242 @@
+[
+  {
+    "features": [
+      "agentic systems",
+      "baseline comparison",
+      "execution gap",
+      "text optimization"
+    ],
+    "paper_id": "2406_07496v1",
+    "space": "mechanism_embedding",
+    "title": "Automatic \u201cDifferentiation\u201d via Text",
+    "weights": {
+      "agentic systems": 1.0,
+      "baseline comparison": 1.0,
+      "execution gap": 1.0,
+      "text optimization": 1.0
+    }
+  },
+  {
+    "features": [
+      "baseline comparison",
+      "embedding retrieval",
+      "hypothesis validation"
+    ],
+    "paper_id": "2408_09574v1",
+    "space": "mechanism_embedding",
+    "title": "PhysBERT: A Text Embedding Model for Physics Scientific Literature",
+    "weights": {
+      "baseline comparison": 1.0,
+      "embedding retrieval": 1.0,
+      "hypothesis validation": 1.0
+    }
+  },
+  {
+    "features": [
+      "agentic systems",
+      "baseline comparison",
+      "embedding retrieval",
+      "execution gap",
+      "human review",
+      "hypothesis validation"
+    ],
+    "paper_id": "2409_04109v1",
+    "space": "mechanism_embedding",
+    "title": "Can LLMs Generate Novel Research Ideas?",
+    "weights": {
+      "agentic systems": 1.0,
+      "baseline comparison": 1.0,
+      "embedding retrieval": 1.0,
+      "execution gap": 1.0,
+      "human review": 1.0,
+      "hypothesis validation": 1.0
+    }
+  },
+  {
+    "features": [
+      "agentic systems",
+      "baseline comparison",
+      "crystal structure",
+      "embedding retrieval",
+      "execution gap",
+      "hypothesis validation",
+      "knowledge graph",
+      "pressure doping",
+      "synthesis",
+      "text optimization"
+    ],
+    "paper_id": "2409_05556v1",
+    "space": "mechanism_embedding",
+    "title": "S CI AGENTS : Automating Scientific Discovery Through",
+    "weights": {
+      "agentic systems": 1.0,
+      "baseline comparison": 1.0,
+      "crystal structure": 1.0,
+      "embedding retrieval": 1.0,
+      "execution gap": 1.0,
+      "hypothesis validation": 1.0,
+      "knowledge graph": 1.0,
+      "pressure doping": 1.0,
+      "synthesis": 1.0,
+      "text optimization": 1.0
+    }
+  },
+  {
+    "features": [
+      "agentic systems",
+      "embedding retrieval",
+      "execution gap",
+      "hypothesis validation"
+    ],
+    "paper_id": "2502_09858v1",
+    "space": "mechanism_embedding",
+    "title": "Automated Hypothesis Validation with Agentic Sequential Falsifications",
+    "weights": {
+      "agentic systems": 1.0,
+      "embedding retrieval": 1.0,
+      "execution gap": 1.0,
+      "hypothesis validation": 1.0
+    }
+  },
+  {
+    "features": [
+      "agentic systems",
+      "baseline comparison",
+      "embedding retrieval",
+      "execution gap",
+      "human review",
+      "hypothesis validation"
+    ],
+    "paper_id": "2506_20803v1",
+    "space": "mechanism_embedding",
+    "title": "The Ideation\u2013Execution Gap: Execution Outcomes",
+    "weights": {
+      "agentic systems": 1.0,
+      "baseline comparison": 1.0,
+      "embedding retrieval": 1.0,
+      "execution gap": 1.0,
+      "human review": 1.0,
+      "hypothesis validation": 1.0
+    }
+  },
+  {
+    "features": [
+      "agentic systems",
+      "baseline comparison",
+      "crystal structure",
+      "cuprates",
+      "embedding retrieval",
+      "execution gap",
+      "human review",
+      "hypothesis validation",
+      "spin fluctuation",
+      "superconductivity",
+      "symmetry topology",
+      "synthesis",
+      "universality"
+    ],
+    "paper_id": "2604_23758v3",
+    "space": "mechanism_embedding",
+    "title": "Agentic Fusion of Large Atomic and Language Models to",
+    "weights": {
+      "agentic systems": 1.0,
+      "baseline comparison": 1.0,
+      "crystal structure": 1.0,
+      "cuprates": 1.0,
+      "embedding retrieval": 1.0,
+      "execution gap": 1.0,
+      "human review": 1.0,
+      "hypothesis validation": 1.0,
+      "spin fluctuation": 1.0,
+      "superconductivity": 1.0,
+      "symmetry topology": 1.0,
+      "synthesis": 1.0,
+      "universality": 1.0
+    }
+  },
+  {
+    "features": [
+      "agentic systems",
+      "baseline comparison",
+      "embedding retrieval",
+      "hypothesis validation",
+      "symmetry topology"
+    ],
+    "paper_id": "2606_23959v2",
+    "space": "mechanism_embedding",
+    "title": "Does My Embedding Reflect That A = B? Evaluating",
+    "weights": {
+      "agentic systems": 1.0,
+      "baseline comparison": 1.0,
+      "embedding retrieval": 1.0,
+      "hypothesis validation": 1.0,
+      "symmetry topology": 1.0
+    }
+  },
+  {
+    "features": [
+      "baseline comparison",
+      "covalency",
+      "crystal structure",
+      "cuprates",
+      "effective hamiltonian",
+      "embedding retrieval",
+      "execution gap",
+      "pressure doping",
+      "spin fluctuation",
+      "strong correlation",
+      "superconductivity",
+      "universality"
+    ],
+    "paper_id": "physical_review_x_15_021071_2025",
+    "space": "mechanism_embedding",
+    "title": "PHYSICAL REVIEW X 15, 021071 (2025)",
+    "weights": {
+      "baseline comparison": 1.0,
+      "covalency": 1.0,
+      "crystal structure": 1.0,
+      "cuprates": 1.0,
+      "effective hamiltonian": 1.0,
+      "embedding retrieval": 1.0,
+      "execution gap": 1.0,
+      "pressure doping": 1.0,
+      "spin fluctuation": 1.0,
+      "strong correlation": 1.0,
+      "superconductivity": 1.0,
+      "universality": 1.0
+    }
+  },
+  {
+    "features": [
+      "baseline comparison",
+      "covalency",
+      "crystal structure",
+      "cuprates",
+      "effective hamiltonian",
+      "embedding retrieval",
+      "pressure doping",
+      "spin fluctuation",
+      "strong correlation",
+      "superconductivity",
+      "symmetry topology",
+      "universality"
+    ],
+    "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+    "space": "mechanism_embedding",
+    "title": "Article https://doi.org/10.1038/s41467-025-56883-x",
+    "weights": {
+      "baseline comparison": 1.0,
+      "covalency": 1.0,
+      "crystal structure": 1.0,
+      "cuprates": 1.0,
+      "effective hamiltonian": 1.0,
+      "embedding retrieval": 1.0,
+      "pressure doping": 1.0,
+      "spin fluctuation": 1.0,
+      "strong correlation": 1.0,
+      "superconductivity": 1.0,
+      "symmetry topology": 1.0,
+      "universality": 1.0
+    }
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "version": "v2",
+  "data_layer": {
+    "local_pdf_dir": "A few papers to reference",
+    "seed_pairs": "data/seed_same_physics_pairs.jsonl",
+    "label_schema": "config/label_schema.json",
+    "curated_first": true,
+    "future_sources": [
+      "zotero_bibtex",
+      "arxiv_physics_abstracts",
+      "semantic_scholar_metadata",
+      "materials_project",
+      "oqmd",
+      "aflow",
+      "cod",
+      "supercon"
+    ]
+  },
+  "model_layer": {
+    "base_encoder": "PhysBERT-like BERT-base encoder",
+    "parameter_scale": "100M-150M",
+    "embedding_dimension": 768,
+    "training_objective": "contrastive_same_physics",
+    "default_loss": "MultipleNegativesRankingLoss plus hard-negative margin loss",
+    "llm_role": "evidence-to-card writer only; not the truth scorer"
+  },
+  "retrieval_layer": {
+    "spaces": [
+      "topic_citation",
+      "mechanism_embedding",
+      "equation_descriptor",
+      "materials_property"
+    ],
+    "local_backend": "json indexes with deterministic sparse scoring",
+    "future_dense_backend": "FAISS or Qdrant hybrid search"
+  },
+  "candidate_policy": {
+    "min_topic_distance": 0.55,
+    "min_mechanism_similarity": 0.02,
+    "prefer_topic_far_mechanism_near": true,
+    "require_evidence_pack": true
+  },
+  "calibration": {
+    "backgrounds": [
+      "all_pairs",
+      "year_matched",
+      "cluster_matched",
+      "topic_far_random",
+      "topic_near_hard_negative"
+    ],
+    "multiple_testing": "benjamini_hochberg_fdr",
+    "confidence_buckets": {
+      "high": "q <= 0.10 and null_percentile >= 0.80",
+      "medium": "q <= 0.25 and null_percentile >= 0.65",
+      "exploratory": "everything else"
+    }
+  },
+  "outputs": {
+    "v2_dir": "outputs/v2",
+    "training_dataset": "outputs/v2/training_dataset",
+    "indexes": "outputs/v2/indexes",
+    "evidence_packs": "outputs/v2/evidence_packs",
+    "review_queue": "outputs/v2/review_queue.jsonl"
+  }
+}

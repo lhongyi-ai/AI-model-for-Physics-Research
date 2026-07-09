@@ -1,0 +1,17 @@
+{
+  "backend": "local_json_sparse_features",
+  "files": {
+    "equation_descriptor": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/indexes/equation_descriptor.json",
+    "materials_property": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/indexes/materials_property.json",
+    "mechanism_embedding": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/indexes/mechanism_embedding.json",
+    "topic_citation": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/indexes/topic_citation.json"
+  },
+  "future_dense_backend": "Replace mechanism_embedding with PhysBERT embeddings in FAISS or Qdrant.",
+  "index_version": "v2.2",
+  "spaces": [
+    "topic_citation",
+    "mechanism_embedding",
+    "equation_descriptor",
+    "materials_property"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "clusters": {
+    "ai_methods": {
+      "tags": {
+        "agentic_systems": ["agent*", "multi-agent", "planner", "critic", "tool use", "autonomous"],
+        "embedding_retrieval": ["embedding*", "retrieval*", "rag", "semantic similarity", "vector representation"],
+        "knowledge_graph": ["knowledge graph", "ontological", "ontology", "concept node", "graph reasoning"],
+        "hypothesis_validation": ["hypothesis", "falsification", "validation", "type-i", "sequential testing"],
+        "text_optimization": ["textgrad", "textual feedback", "backpropagates", "optimization"]
+      }
+    },
+    "physics_mechanism": {
+      "tags": {
+        "effective_hamiltonian": ["hamiltonian", "hubbard", "t-j", "heisenberg", "ising", "tight-binding"],
+        "superconductivity": ["superconduct*", "pairing", "critical temperature", "cooper pair", "pairing gap"],
+        "strong_correlation": ["strongly correlated", "strong correlation", "electron correlation", "mott", "charge transfer", "dmft"],
+        "spin_fluctuation": ["spin fluctuation", "superexchange", "magnetism", "magnetic", "spin"],
+        "symmetry_topology": ["symmetry", "topological", "topology", "topological invariant", "berry"],
+        "universality": ["universality", "critical exponent", "phase transition", "order parameter"]
+      }
+    },
+    "materials_chemistry": {
+      "tags": {
+        "crystal_structure": ["crystal*", "lattice", "unit cell", "space group"],
+        "cuprates": ["cuprate", "copper-oxygen", "cu-o", "cuo", "cuprates"],
+        "synthesis": ["synthesis", "synthesize", "experimental verification", "annealing"],
+        "pressure_doping": ["pressure", "doping", "hole-doped", "optimal doping", "intralayer"],
+        "covalency": ["covalency", "covalent", "orbital", "hybridization"]
+      }
+    },
+    "evaluation": {
+      "tags": {
+        "human_review": ["human study", "expert reviewer", "blind review", "rated", "human expert"],
+        "execution_gap": ["execution", "implemented", "feasibility", "outcome"],
+        "baseline_comparison": ["baseline", "ablation", "comparison", "benchmark"]
+      }
+    }
+  }
+}

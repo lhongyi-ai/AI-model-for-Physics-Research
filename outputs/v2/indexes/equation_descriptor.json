@@ -1,0 +1,112 @@
+[
+  {
+    "features": [],
+    "paper_id": "2406_07496v1",
+    "space": "equation_descriptor",
+    "title": "Automatic \u201cDifferentiation\u201d via Text",
+    "weights": {}
+  },
+  {
+    "features": [],
+    "paper_id": "2408_09574v1",
+    "space": "equation_descriptor",
+    "title": "PhysBERT: A Text Embedding Model for Physics Scientific Literature",
+    "weights": {}
+  },
+  {
+    "features": [],
+    "paper_id": "2409_04109v1",
+    "space": "equation_descriptor",
+    "title": "Can LLMs Generate Novel Research Ideas?",
+    "weights": {}
+  },
+  {
+    "features": [],
+    "paper_id": "2409_05556v1",
+    "space": "equation_descriptor",
+    "title": "S CI AGENTS : Automating Scientific Discovery Through",
+    "weights": {}
+  },
+  {
+    "features": [
+      "critical"
+    ],
+    "paper_id": "2502_09858v1",
+    "space": "equation_descriptor",
+    "title": "Automated Hypothesis Validation with Agentic Sequential Falsifications",
+    "weights": {
+      "critical": 1.0
+    }
+  },
+  {
+    "features": [
+      "gap"
+    ],
+    "paper_id": "2506_20803v1",
+    "space": "equation_descriptor",
+    "title": "The Ideation\u2013Execution Gap: Execution Outcomes",
+    "weights": {
+      "gap": 1.0
+    }
+  },
+  {
+    "features": [
+      "tc"
+    ],
+    "paper_id": "2604_23758v3",
+    "space": "equation_descriptor",
+    "title": "Agentic Fusion of Large Atomic and Language Models to",
+    "weights": {
+      "tc": 1.0
+    }
+  },
+  {
+    "features": [],
+    "paper_id": "2606_23959v2",
+    "space": "equation_descriptor",
+    "title": "Does My Embedding Reflect That A = B? Evaluating",
+    "weights": {}
+  },
+  {
+    "features": [
+      "doping",
+      "gap",
+      "hubbard",
+      "superexchange"
+    ],
+    "paper_id": "physical_review_x_15_021071_2025",
+    "space": "equation_descriptor",
+    "title": "PHYSICAL REVIEW X 15, 021071 (2025)",
+    "weights": {
+      "doping": 1.0,
+      "gap": 1.0,
+      "hubbard": 1.0,
+      "superexchange": 1.0
+    }
+  },
+  {
+    "features": [
+      "covalency",
+      "critical",
+      "doping",
+      "gap",
+      "pairing",
+      "pressure",
+      "superexchange",
+      "tc"
+    ],
+    "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+    "space": "equation_descriptor",
+    "title": "Article https://doi.org/10.1038/s41467-025-56883-x",
+    "weights": {
+      "covalency": 1.0,
+      "critical": 1.0,
+      "doping": 1.0,
+      "gap": 1.0,
+      "pairing": 1.0,
+      "pressure": 1.0,
+      "superexchange": 1.0,
+      "tc": 1.0
+    }
+  }
+]

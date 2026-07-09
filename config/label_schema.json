@@ -1,0 +1,64 @@
+{
+  "version": "v2.0",
+  "primary_labels": {
+    "same_physics": {
+      "target_similarity": 1.0,
+      "loss_role": "positive",
+      "definition": "The pair shares a transferable physical mechanism, effective theory, symmetry, universality class, descriptor, or experimentally falsifiable trend."
+    },
+    "adjacent_not_same": {
+      "target_similarity": 0.35,
+      "loss_role": "adjacent",
+      "definition": "The pair is scientifically related, but the mechanism should not be collapsed into the same-physics class."
+    },
+    "hard_negative": {
+      "target_similarity": 0.0,
+      "loss_role": "hard_negative",
+      "definition": "The pair is lexically or topically similar but physically misleading, false, or non-transferable."
+    },
+    "weak_same_physics_candidate": {
+      "target_similarity": 0.65,
+      "loss_role": "weak_positive",
+      "definition": "The pipeline found a topic-far/mechanism-near candidate. Use only with low weight until expert reviewed."
+    }
+  },
+  "mechanism_axes": [
+    "effective_hamiltonian",
+    "symmetry",
+    "universality_class",
+    "order_parameter",
+    "material_descriptor",
+    "experimental_trend",
+    "topological_invariant",
+    "fractionalization",
+    "gauge_structure",
+    "energy_scale",
+    "dimensionality",
+    "pairing_mechanism",
+    "correlation_strength"
+  ],
+  "evidence_status": [
+    "expert_labeled",
+    "literature_supported",
+    "weak_model_generated",
+    "contradicted",
+    "insufficient_evidence"
+  ],
+  "review_dimensions": [
+    "novelty",
+    "physics_plausibility",
+    "feasibility",
+    "testability"
+  ],
+  "annotation_fields": [
+    "pair_id",
+    "left_text",
+    "right_text",
+    "label",
+    "mechanism_axes",
+    "evidence_status",
+    "reviewer",
+    "rationale",
+    "confidence"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "calibration": {
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "confidence_bucket": "exploratory",
+    "empirical_p_value": 0.0652,
+    "fdr_q_value": 1.0,
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      },
+      "year_matched": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      }
+    },
+    "null_percentile": 0.9778
+  },
+  "candidate": {
+    "bridge_mechanisms": [
+      "ai_methods:agentic_systems",
+      "ai_methods:embedding_retrieval",
+      "ai_methods:hypothesis_validation",
+      "evaluation:baseline_comparison",
+      "evaluation:execution_gap",
+      "evaluation:human_review"
+    ],
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "cluster_distance": 0.0,
+    "confidence_bucket": "exploratory",
+    "descriptor_overlap": [],
+    "empirical_p_value": 0.0652,
+    "fdr_q_value": 1.0,
+    "index_scores": {
+      "equation_descriptor": 0.0,
+      "materials_property": 0.0,
+      "mechanism_embedding": 1.0,
+      "topic_citation": 0.1474
+    },
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      },
+      "year_matched": {
+        "empirical_p_value": 0.0652,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9778
+      }
+    },
+    "materials_overlap": [],
+    "mechanism_similarity": 1.0,
+    "null_percentile": 0.9778,
+    "rationale": "Topic distance is 0.79, cluster distance is 0.00, and shared mechanism tags include agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap. V2 index scores: topic=0.15, mechanism=1.00, descriptor=0.00, materials=0.00.",
+    "score": 0.5758,
+    "source_clusters": [
+      "ai_methods",
+      "evaluation"
+    ],
+    "source_id": "2409_04109v1",
+    "target_clusters": [
+      "ai_methods",
+      "evaluation"
+    ],
+    "target_id": "2506_20803v1",
+    "topic_distance": 0.7879
+  },
+  "counter_evidence": [
+    "No equation/descriptor overlap was found in the local text sample.",
+    "The local FDR estimate is high, so this should be treated as exploratory.",
+    "The pair is not very far in broad cluster space; novelty may be limited."
+  ],
+  "descriptor_table": {
+    "bridge_mechanisms": [
+      "agentic systems",
+      "embedding retrieval",
+      "hypothesis validation",
+      "baseline comparison",
+      "execution gap",
+      "human review"
+    ],
+    "descriptor_overlap": [],
+    "materials_overlap": []
+  },
+  "pack_id": "evidence_pack_0002_2409_04109v1__2506_20803v1",
+  "retrieval_context": {
+    "equation_descriptor": [],
+    "materials_property": [],
+    "mechanism_embedding": [
+      {
+        "matched_terms": [
+          "human review"
+        ],
+        "paper_id": "2409_04109v1",
+        "snippet": "We release our agent implementation and all human review scores at: https://github.com/NoviScl/AI-Researcher.",
+        "title": "Can LLMs Generate Novel Research Ideas?"
+      },
+      {
+        "matched_terms": [
+          "execution gap"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "Despite the significantly higher pre-execution ideation scores from LLMs, the huge ideation-execution gap leads to a flip in the rankings between LLMs and humans.",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      },
+      {
+        "matched_terms": [
+          "execution gap"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "In contrast, human expert ideas only incur small drops from the ideation evaluation to the execution evaluation, significantly smaller than the ideation-execution gap of LLM-generated ideas (p < 0.05; Figure 2).",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      }
+    ],
+    "topic_citation": [
+      {
+        "matched_terms": [
+          "being",
+          "expert",
+          "generate",
+          "idea",
+          "ideas",
+          "ideation",
+          "judged",
+          "llm",
+          "llm-generated",
+          "more",
+          "nlp",
+          "novel",
+          "over",
+          "recruiting",
+          "research",
+          "researchers",
+          "than"
+        ],
+        "paper_id": "2409_04109v1",
+        "snippet": "By recruiting over 100 NLP researchers to write novel ideas and blind reviews of both LLM and human ideas, we obtain the first statistically significant conclusion on current LLM capabilities for research ideation: we find LLM-generated ideas are judged as more novel (p < 0.05) than human expert ideas while being judged slightly weaker on feasibility.",
+        "title": "Can LLMs Generate Novel Research Ideas?"
+      },
+      {
+        "matched_terms": [
+          "expert",
+          "generate",
+          "idea",
+          "ideas",
+          "judged",
+          "llm",
+          "llm-generated",
+          "more",
+          "novel",
+          "process",
+          "research",
+          "than"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "A key capability for this process is the ability to generate novel research ideas, and prior studies have found settings in which LLM-generated research ideas were judged as more novel than human-expert ideas.",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      }
+    ]
+  },
+  "source_id": "2409_04109v1",
+  "target_id": "2506_20803v1",
+  "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: Can LLMs Generate Novel Research Ideas?\nTarget system/paper: The Ideation\u2013Execution Gap: Execution Outcomes\nBridge mechanisms: agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap, human review\nDescriptor overlap: none found\nMaterials/property overlap: none found\nCalibration: p=0.0652, q=1.0, percentile=0.9778, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+}

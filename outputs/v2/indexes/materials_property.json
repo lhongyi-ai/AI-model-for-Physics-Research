@@ -1,0 +1,104 @@
+[
+  {
+    "features": [],
+    "paper_id": "2406_07496v1",
+    "space": "materials_property",
+    "title": "Automatic \u201cDifferentiation\u201d via Text",
+    "weights": {}
+  },
+  {
+    "features": [],
+    "paper_id": "2408_09574v1",
+    "space": "materials_property",
+    "title": "PhysBERT: A Text Embedding Model for Physics Scientific Literature",
+    "weights": {}
+  },
+  {
+    "features": [],
+    "paper_id": "2409_04109v1",
+    "space": "materials_property",
+    "title": "Can LLMs Generate Novel Research Ideas?",
+    "weights": {}
+  },
+  {
+    "features": [
+      "synthesis"
+    ],
+    "paper_id": "2409_05556v1",
+    "space": "materials_property",
+    "title": "S CI AGENTS : Automating Scientific Discovery Through",
+    "weights": {
+      "synthesis": 1.0
+    }
+  },
+  {
+    "features": [],
+    "paper_id": "2502_09858v1",
+    "space": "materials_property",
+    "title": "Automated Hypothesis Validation with Agentic Sequential Falsifications",
+    "weights": {}
+  },
+  {
+    "features": [],
+    "paper_id": "2506_20803v1",
+    "space": "materials_property",
+    "title": "The Ideation\u2013Execution Gap: Execution Outcomes",
+    "weights": {}
+  },
+  {
+    "features": [
+      "hfzrre4",
+      "scre8",
+      "stability",
+      "vre7"
+    ],
+    "paper_id": "2604_23758v3",
+    "space": "materials_property",
+    "title": "Agentic Fusion of Large Atomic and Language Models to",
+    "weights": {
+      "hfzrre4": 1.0,
+      "scre8": 1.0,
+      "stability": 1.0,
+      "vre7": 1.0
+    }
+  },
+  {
+    "features": [],
+    "paper_id": "2606_23959v2",
+    "space": "materials_property",
+    "title": "Does My Embedding Reflect That A = B? Evaluating",
+    "weights": {}
+  },
+  {
+    "features": [
+      "cuo2",
+      "hgba2",
+      "layer"
+    ],
+    "paper_id": "physical_review_x_15_021071_2025",
+    "space": "materials_property",
+    "title": "PHYSICAL REVIEW X 15, 021071 (2025)",
+    "weights": {
+      "cuo2": 1.0,
+      "hgba2": 1.0,
+      "layer": 1.0
+    }
+  },
+  {
+    "features": [
+      "cuprate",
+      "gpa5",
+      "layer",
+      "perovskite"
+    ],
+    "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+    "space": "materials_property",
+    "title": "Article https://doi.org/10.1038/s41467-025-56883-x",
+    "weights": {
+      "cuprate": 1.0,
+      "gpa5": 1.0,
+      "layer": 1.0,
+      "perovskite": 1.0
+    }
+  }
+]

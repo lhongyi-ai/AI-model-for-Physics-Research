@@ -1,0 +1,277 @@
+{
+  "note": "Use only after experts compare hypothesis cards pairwise. Keep dimensions separate.",
+  "rating_system": "optional_pairwise_elo",
+  "ratings": {
+    "review_0001_physical_review_x_15_021071_2025__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0002_2409_04109v1__2506_20803v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0003_2408_09574v1__2606_23959v2": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0004_2409_04109v1__2606_23959v2": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0005_2506_20803v1__2606_23959v2": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0006_2502_09858v1__2506_20803v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0007_2506_20803v1__2604_23758v3": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0008_2409_04109v1__2502_09858v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0009_2409_04109v1__2604_23758v3": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0010_2604_23758v3__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0011_2502_09858v1__2606_23959v2": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0012_2506_20803v1__physical_review_x_15_021071_2025": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0013_2409_05556v1__2506_20803v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0014_2409_05556v1__2606_23959v2": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0015_2409_04109v1__2409_05556v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0016_2406_07496v1__2409_05556v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0017_2409_05556v1__2604_23758v3": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0018_2408_09574v1__2506_20803v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0019_2408_09574v1__2409_04109v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0020_2604_23758v3__physical_review_x_15_021071_2025": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0021_2409_05556v1__2502_09858v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0022_2604_23758v3__2606_23959v2": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0023_2502_09858v1__2604_23758v3": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0024_2406_07496v1__2506_20803v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0025_2406_07496v1__2409_04109v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0026_2408_09574v1__2409_05556v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0027_2408_09574v1__2604_23758v3": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0028_2409_05556v1__physical_review_x_15_021071_2025": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0029_2506_20803v1__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0030_2408_09574v1__2502_09858v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0031_2409_04109v1__physical_review_x_15_021071_2025": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0032_2406_07496v1__2604_23758v3": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0033_2406_07496v1__2606_23959v2": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0034_2408_09574v1__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0035_2502_09858v1__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0036_2406_07496v1__physical_review_x_15_021071_2025": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0037_2502_09858v1__physical_review_x_15_021071_2025": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0038_2409_05556v1__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0039_2406_07496v1__2502_09858v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0040_2606_23959v2__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0041_2408_09574v1__physical_review_x_15_021071_2025": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0042_2409_04109v1__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0043_2406_07496v1__article_https_doi_org_10_1038_s41467_025_56883_x": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0044_2606_23959v2__physical_review_x_15_021071_2025": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    },
+    "review_0045_2406_07496v1__2408_09574v1": {
+      "feasibility": 1000.0,
+      "novelty": 1000.0,
+      "physics_plausibility": 1000.0,
+      "testability": 1000.0
+    }
+  },
+  "version": "v2.3"
+}

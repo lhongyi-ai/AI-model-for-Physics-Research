@@ -1,0 +1,64 @@
+{
+  "bridge_mechanisms": [
+    "ai_methods:agentic_systems",
+    "ai_methods:embedding_retrieval",
+    "ai_methods:hypothesis_validation",
+    "evaluation:baseline_comparison",
+    "evaluation:execution_gap",
+    "evaluation:human_review"
+  ],
+  "card_id": "hypothesis_002_2409_04109v1__2506_20803v1",
+  "evidence": [
+    {
+      "matched_terms": [
+        "human review"
+      ],
+      "paper_id": "2409_04109v1",
+      "snippet": "We release our agent implementation and all human review scores at: https://github.com/NoviScl/AI-Researcher.",
+      "title": "Can LLMs Generate Novel Research Ideas?"
+    },
+    {
+      "matched_terms": [
+        "execution gap"
+      ],
+      "paper_id": "2506_20803v1",
+      "snippet": "Despite the significantly higher pre-execution ideation scores from LLMs, the huge ideation-execution gap leads to a flip in the rankings between LLMs and humans.",
+      "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+    },
+    {
+      "matched_terms": [
+        "execution gap"
+      ],
+      "paper_id": "2506_20803v1",
+      "snippet": "In contrast, human expert ideas only incur small drops from the ideation evaluation to the execution evaluation, significantly smaller than the ideation-execution gap of LLM-generated ideas (p < 0.05; Figure 2).",
+      "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+    }
+  ],
+  "falsifiable_prediction": "If the bridge mechanism (agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap, human review) is genuine, then an intervention or descriptor used in the source system should predict a measurable trend in the target system better than a topic-only baseline.",
+  "hypothesis": "Although 'Can LLMs Generate Novel Research Ideas?' and 'The Ideation\u2013Execution Gap: Execution Outcomes' sit far apart in topic space, they may support a transferable research hypothesis through agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap, human review.",
+  "novelty_reason": "The pair is prioritized because lexical/topic overlap is low while the mechanism tags overlap. This is the intended far-distance fusion signal.",
+  "physics_calibration": "Before treating the link as real, compare the validation setup, evidence standard, baseline, failure mode, and whether the methodological lesson transfers to physics hypothesis discovery. Empirical p-value=0.0652, FDR q-value=0.5652, null percentile=0.9778.",
+  "risks": [
+    "Shared vocabulary may still hide different microscopic physics.",
+    "The current prototype uses rule-based tags, so it should be replaced by contrastive embeddings for serious use.",
+    "A plausible hypothesis card is not evidence of correctness until it survives falsification.",
+    "Current local-null calibration indicates high false-positive risk."
+  ],
+  "scores": {
+    "cluster_distance": 0.0,
+    "empirical_p_value": 0.0652,
+    "fdr_q_value": 0.5652,
+    "mechanism_similarity": 1.0,
+    "null_percentile": 0.9778,
+    "score": 0.8324,
+    "topic_distance": 0.7879
+  },
+  "source_id": "2409_04109v1",
+  "suggested_validation": [
+    "Run literature RAG to collect direct evidence and counterexamples for the bridge mechanism.",
+    "Ask a domain expert to label whether this is same-physics, adjacent-physics, or false analogy.",
+    "Compare the link score against random paper pairings with matched publication year and cluster frequency.",
+    "Design one minimal calculation, database query, or experiment that could falsify the proposed transfer."
+  ],
+  "target_id": "2506_20803v1"
+}

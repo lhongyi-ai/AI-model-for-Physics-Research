@@ -1,0 +1,273 @@
+[
+  {
+    "bridge_mechanisms": [
+      "materials_chemistry:covalency",
+      "materials_chemistry:crystal_structure",
+      "materials_chemistry:cuprates",
+      "materials_chemistry:pressure_doping",
+      "physics_mechanism:effective_hamiltonian",
+      "physics_mechanism:spin_fluctuation",
+      "physics_mechanism:strong_correlation",
+      "physics_mechanism:superconductivity",
+      "physics_mechanism:universality"
+    ],
+    "card_id": "hypothesis_001_physical_review_x_15_021071_2025__article_https_doi_org_10_1038_s41467_025_56883_x",
+    "evidence": [
+      {
+        "matched_terms": [
+          "cuprates",
+          "superconductivity"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "A representative example is the putative correla- dependence of the DMET procedure on the DFT starting tion between the superexchange J and superconductivity in point, which leads to overly persistent antiferromagnetism cuprates.",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "cuprates",
+          "superconductivity"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "Tremblay ,1 David Se\u0301ne\u0301chal ,1 and Kristjan Haule 3 1 De\u0301partement de physique, Regroupement que\u0301be\u0301cois sur les mate\u0301riaux de pointe and Institut quantique, Universite\u0301 de Sherbrooke, 2500 Boulevard de l'Universite\u0301, Sherbrooke, Que\u0301bec J1K2R1, Canada 2 Universite\u0301 de Strasbourg, CNRS, Institut de Physique et Chimie des Mate\u0301riaux de Strasbourg, UMR 7504, F-67000 Strasbourg, France 3 Center for Materials Theory, Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08854, USA (Received 13 October 2024; revised 7 March 2025; accepted 7 April 2025; published 28 May 2025) Significant progress toward a theory of high-temperature superconductivity in cuprates has been ",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "cuprates",
+          "superconductivity"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "Since the discovery of high-temperature superconductivity in the Cuprate superconductors are layered perovskite compounds with cuprates almost 40 years ago, obtaining a microscopic description two-dimensional copper-oxygen planes separated by buffer layers of of the phenomenon has challenged theoretical materials science1,2.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      },
+      {
+        "matched_terms": [
+          "superconductivity"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "First, the temperature superconductivity in new materials.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      }
+    ],
+    "falsifiable_prediction": "If the bridge mechanism (covalency, crystal structure, cuprates, pressure doping, effective hamiltonian, spin fluctuation) is genuine, then an intervention or descriptor used in the source system should predict a measurable trend in the target system better than a topic-only baseline.",
+    "hypothesis": "Although 'PHYSICAL REVIEW X 15, 021071 (2025)' and 'Article https://doi.org/10.1038/s41467-025-56883-x' sit far apart in topic space, they may support a transferable research hypothesis through covalency, crystal structure, cuprates, pressure doping, effective hamiltonian, spin fluctuation.",
+    "novelty_reason": "The pair is prioritized because lexical/topic overlap is low while the mechanism tags overlap. This is the intended far-distance fusion signal.",
+    "physics_calibration": "Before treating the link as real, compare the effective Hamiltonian, relevant symmetry, order parameter, dimensionality, energy scales, material descriptors, and observable consequences. Empirical p-value=0.0435, FDR q-value=0.5652, null percentile=1.0000.",
+    "risks": [
+      "Shared vocabulary may still hide different microscopic physics.",
+      "The current prototype uses rule-based tags, so it should be replaced by contrastive embeddings for serious use.",
+      "A plausible hypothesis card is not evidence of correctness until it survives falsification.",
+      "Current local-null calibration indicates high false-positive risk."
+    ],
+    "scores": {
+      "cluster_distance": 0.0,
+      "empirical_p_value": 0.0435,
+      "fdr_q_value": 0.5652,
+      "mechanism_similarity": 0.8462,
+      "null_percentile": 1.0,
+      "score": 0.8684,
+      "topic_distance": 0.973
+    },
+    "source_id": "physical_review_x_15_021071_2025",
+    "suggested_validation": [
+      "Run literature RAG to collect direct evidence and counterexamples for the bridge mechanism.",
+      "Ask a domain expert to label whether this is same-physics, adjacent-physics, or false analogy.",
+      "Compare the link score against random paper pairings with matched publication year and cluster frequency.",
+      "Design one minimal calculation, database query, or experiment that could falsify the proposed transfer."
+    ],
+    "target_id": "article_https_doi_org_10_1038_s41467_025_56883_x"
+  },
+  {
+    "bridge_mechanisms": [
+      "ai_methods:agentic_systems",
+      "ai_methods:embedding_retrieval",
+      "ai_methods:hypothesis_validation",
+      "evaluation:baseline_comparison",
+      "evaluation:execution_gap",
+      "evaluation:human_review"
+    ],
+    "card_id": "hypothesis_002_2409_04109v1__2506_20803v1",
+    "evidence": [
+      {
+        "matched_terms": [
+          "human review"
+        ],
+        "paper_id": "2409_04109v1",
+        "snippet": "We release our agent implementation and all human review scores at: https://github.com/NoviScl/AI-Researcher.",
+        "title": "Can LLMs Generate Novel Research Ideas?"
+      },
+      {
+        "matched_terms": [
+          "execution gap"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "Despite the significantly higher pre-execution ideation scores from LLMs, the huge ideation-execution gap leads to a flip in the rankings between LLMs and humans.",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      },
+      {
+        "matched_terms": [
+          "execution gap"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "In contrast, human expert ideas only incur small drops from the ideation evaluation to the execution evaluation, significantly smaller than the ideation-execution gap of LLM-generated ideas (p < 0.05; Figure 2).",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      }
+    ],
+    "falsifiable_prediction": "If the bridge mechanism (agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap, human review) is genuine, then an intervention or descriptor used in the source system should predict a measurable trend in the target system better than a topic-only baseline.",
+    "hypothesis": "Although 'Can LLMs Generate Novel Research Ideas?' and 'The Ideation\u2013Execution Gap: Execution Outcomes' sit far apart in topic space, they may support a transferable research hypothesis through agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap, human review.",
+    "novelty_reason": "The pair is prioritized because lexical/topic overlap is low while the mechanism tags overlap. This is the intended far-distance fusion signal.",
+    "physics_calibration": "Before treating the link as real, compare the validation setup, evidence standard, baseline, failure mode, and whether the methodological lesson transfers to physics hypothesis discovery. Empirical p-value=0.0652, FDR q-value=0.5652, null percentile=0.9778.",
+    "risks": [
+      "Shared vocabulary may still hide different microscopic physics.",
+      "The current prototype uses rule-based tags, so it should be replaced by contrastive embeddings for serious use.",
+      "A plausible hypothesis card is not evidence of correctness until it survives falsification.",
+      "Current local-null calibration indicates high false-positive risk."
+    ],
+    "scores": {
+      "cluster_distance": 0.0,
+      "empirical_p_value": 0.0652,
+      "fdr_q_value": 0.5652,
+      "mechanism_similarity": 1.0,
+      "null_percentile": 0.9778,
+      "score": 0.8324,
+      "topic_distance": 0.7879
+    },
+    "source_id": "2409_04109v1",
+    "suggested_validation": [
+      "Run literature RAG to collect direct evidence and counterexamples for the bridge mechanism.",
+      "Ask a domain expert to label whether this is same-physics, adjacent-physics, or false analogy.",
+      "Compare the link score against random paper pairings with matched publication year and cluster frequency.",
+      "Design one minimal calculation, database query, or experiment that could falsify the proposed transfer."
+    ],
+    "target_id": "2506_20803v1"
+  },
+  {
+    "bridge_mechanisms": [
+      "ai_methods:agentic_systems",
+      "ai_methods:embedding_retrieval",
+      "ai_methods:hypothesis_validation",
+      "evaluation:baseline_comparison",
+      "evaluation:execution_gap",
+      "evaluation:human_review"
+    ],
+    "card_id": "hypothesis_003_2506_20803v1__2604_23758v3",
+    "evidence": [
+      {
+        "matched_terms": [
+          "execution gap"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "Despite the significantly higher pre-execution ideation scores from LLMs, the huge ideation-execution gap leads to a flip in the rankings between LLMs and humans.",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      },
+      {
+        "matched_terms": [
+          "execution gap"
+        ],
+        "paper_id": "2506_20803v1",
+        "snippet": "In contrast, human expert ideas only incur small drops from the ideation evaluation to the execution evaluation, significantly smaller than the ideation-execution gap of LLM-generated ideas (p < 0.05; Figure 2).",
+        "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+      }
+    ],
+    "falsifiable_prediction": "If the bridge mechanism (agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap, human review) is genuine, then an intervention or descriptor used in the source system should predict a measurable trend in the target system better than a topic-only baseline.",
+    "hypothesis": "Although 'The Ideation\u2013Execution Gap: Execution Outcomes' and 'Agentic Fusion of Large Atomic and Language Models to' sit far apart in topic space, they may support a transferable research hypothesis through agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap, human review.",
+    "novelty_reason": "The pair is prioritized because lexical/topic overlap is low while the mechanism tags overlap. This is the intended far-distance fusion signal.",
+    "physics_calibration": "Before treating the link as real, compare the validation setup, evidence standard, baseline, failure mode, and whether the methodological lesson transfers to physics hypothesis discovery. Empirical p-value=0.0870, FDR q-value=0.5652, null percentile=0.9556.",
+    "risks": [
+      "Shared vocabulary may still hide different microscopic physics.",
+      "The current prototype uses rule-based tags, so it should be replaced by contrastive embeddings for serious use.",
+      "A plausible hypothesis card is not evidence of correctness until it survives falsification.",
+      "Current local-null calibration indicates high false-positive risk."
+    ],
+    "scores": {
+      "cluster_distance": 0.5,
+      "empirical_p_value": 0.087,
+      "fdr_q_value": 0.5652,
+      "mechanism_similarity": 0.4615,
+      "null_percentile": 0.9556,
+      "score": 0.777,
+      "topic_distance": 0.9767
+    },
+    "source_id": "2506_20803v1",
+    "suggested_validation": [
+      "Run literature RAG to collect direct evidence and counterexamples for the bridge mechanism.",
+      "Ask a domain expert to label whether this is same-physics, adjacent-physics, or false analogy.",
+      "Compare the link score against random paper pairings with matched publication year and cluster frequency.",
+      "Design one minimal calculation, database query, or experiment that could falsify the proposed transfer."
+    ],
+    "target_id": "2604_23758v3"
+  },
+  {
+    "bridge_mechanisms": [
+      "ai_methods:agentic_systems",
+      "ai_methods:embedding_retrieval",
+      "ai_methods:hypothesis_validation",
+      "evaluation:baseline_comparison"
+    ],
+    "card_id": "hypothesis_004_2409_04109v1__2606_23959v2",
+    "evidence": [],
+    "falsifiable_prediction": "If the bridge mechanism (agentic systems, embedding retrieval, hypothesis validation, baseline comparison) is genuine, then an intervention or descriptor used in the source system should predict a measurable trend in the target system better than a topic-only baseline.",
+    "hypothesis": "Although 'Can LLMs Generate Novel Research Ideas?' and 'Does My Embedding Reflect That A = B? Evaluating' sit far apart in topic space, they may support a transferable research hypothesis through agentic systems, embedding retrieval, hypothesis validation, baseline comparison.",
+    "novelty_reason": "The pair is prioritized because lexical/topic overlap is low while the mechanism tags overlap. This is the intended far-distance fusion signal.",
+    "physics_calibration": "Before treating the link as real, compare the validation setup, evidence standard, baseline, failure mode, and whether the methodological lesson transfers to physics hypothesis discovery. Empirical p-value=0.1087, FDR q-value=0.5652, null percentile=0.9333.",
+    "risks": [
+      "Shared vocabulary may still hide different microscopic physics.",
+      "The current prototype uses rule-based tags, so it should be replaced by contrastive embeddings for serious use.",
+      "A plausible hypothesis card is not evidence of correctness until it survives falsification.",
+      "Current local-null calibration indicates high false-positive risk."
+    ],
+    "scores": {
+      "cluster_distance": 0.3333,
+      "empirical_p_value": 0.1087,
+      "fdr_q_value": 0.5652,
+      "mechanism_similarity": 0.5714,
+      "null_percentile": 0.9333,
+      "score": 0.7751,
+      "topic_distance": 0.9603
+    },
+    "source_id": "2409_04109v1",
+    "suggested_validation": [
+      "Run literature RAG to collect direct evidence and counterexamples for the bridge mechanism.",
+      "Ask a domain expert to label whether this is same-physics, adjacent-physics, or false analogy.",
+      "Compare the link score against random paper pairings with matched publication year and cluster frequency.",
+      "Design one minimal calculation, database query, or experiment that could falsify the proposed transfer."
+    ],
+    "target_id": "2606_23959v2"
+  },
+  {
+    "bridge_mechanisms": [
+      "ai_methods:embedding_retrieval",
+      "ai_methods:hypothesis_validation",
+      "evaluation:baseline_comparison"
+    ],
+    "card_id": "hypothesis_005_2408_09574v1__2606_23959v2",
+    "evidence": [],
+    "falsifiable_prediction": "If the bridge mechanism (embedding retrieval, hypothesis validation, baseline comparison) is genuine, then an intervention or descriptor used in the source system should predict a measurable trend in the target system better than a topic-only baseline.",
+    "hypothesis": "Although 'PhysBERT: A Text Embedding Model for Physics Scientific Literature' and 'Does My Embedding Reflect That A = B? Evaluating' sit far apart in topic space, they may support a transferable research hypothesis through embedding retrieval, hypothesis validation, baseline comparison.",
+    "novelty_reason": "The pair is prioritized because lexical/topic overlap is low while the mechanism tags overlap. This is the intended far-distance fusion signal.",
+    "physics_calibration": "Before treating the link as real, compare the validation setup, evidence standard, baseline, failure mode, and whether the methodological lesson transfers to physics hypothesis discovery. Empirical p-value=0.1304, FDR q-value=0.5652, null percentile=0.9111.",
+    "risks": [
+      "Shared vocabulary may still hide different microscopic physics.",
+      "The current prototype uses rule-based tags, so it should be replaced by contrastive embeddings for serious use.",
+      "A plausible hypothesis card is not evidence of correctness until it survives falsification.",
+      "Current local-null calibration indicates high false-positive risk."
+    ],
+    "scores": {
+      "cluster_distance": 0.3333,
+      "empirical_p_value": 0.1304,
+      "fdr_q_value": 0.5652,
+      "mechanism_similarity": 0.6,
+      "null_percentile": 0.9111,
+      "score": 0.7705,
+      "topic_distance": 0.9444
+    },
+    "source_id": "2408_09574v1",
+    "suggested_validation": [
+      "Run literature RAG to collect direct evidence and counterexamples for the bridge mechanism.",
+      "Ask a domain expert to label whether this is same-physics, adjacent-physics, or false analogy.",
+      "Compare the link score against random paper pairings with matched publication year and cluster frequency.",
+      "Design one minimal calculation, database query, or experiment that could falsify the proposed transfer."
+    ],
+    "target_id": "2606_23959v2"
+  }
+]

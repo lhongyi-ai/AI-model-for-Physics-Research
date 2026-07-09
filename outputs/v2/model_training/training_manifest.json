@@ -1,0 +1,35 @@
+{
+  "base_model": "physbert-or-bert-base-physics",
+  "dataset": {
+    "test": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/training_dataset/test.jsonl",
+    "test_rows": 5,
+    "train": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/training_dataset/train.jsonl",
+    "train_rows": 44,
+    "validation": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/training_dataset/validation.jsonl",
+    "validation_rows": 1
+  },
+  "dry_run_command": "python scripts/train_same_physics_embedding.py --dataset-dir outputs/v2/training_dataset",
+  "embedding_dimension": 768,
+  "evaluation": [
+    "same_physics recall@k",
+    "hard_negative separation accuracy",
+    "topic-far mechanism-near retrieval rate",
+    "retrospective discovery holdout"
+  ],
+  "objective": {
+    "adjacent_pairs": "adjacent_not_same",
+    "hard_negatives": "hard_negative",
+    "positive_pairs": "same_physics",
+    "primary": "contrastive same-physics retrieval",
+    "weak_pairs": "weak_same_physics_candidate with reduced weights"
+  },
+  "output_model_dir": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/model_training",
+  "parameter_scale": "100M-150M",
+  "recommended_losses": [
+    "CosineSimilarityLoss for target_similarity supervision",
+    "MultipleNegativesRankingLoss for clean same_physics positives",
+    "TripletLoss or margin loss for hard_negative mining"
+  ],
+  "run_command": "python scripts/train_same_physics_embedding.py --dataset-dir outputs/v2/training_dataset --output-dir models/same_physics_encoder_v2 --run",
+  "version": "v2.1"
+}

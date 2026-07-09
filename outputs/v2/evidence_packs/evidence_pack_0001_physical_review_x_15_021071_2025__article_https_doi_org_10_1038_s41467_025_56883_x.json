@@ -1,0 +1,289 @@
+{
+  "calibration": {
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "confidence_bucket": "exploratory",
+    "empirical_p_value": 0.0435,
+    "fdr_q_value": 1.0,
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.0435,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 1.0
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.0435,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 1.0
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.0444,
+        "mean_score": 0.4798,
+        "n": 44,
+        "null_percentile": 1.0
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.0435,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 1.0
+      },
+      "year_matched": {
+        "empirical_p_value": 0.0435,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 1.0
+      }
+    },
+    "null_percentile": 1.0
+  },
+  "candidate": {
+    "bridge_mechanisms": [
+      "materials_chemistry:covalency",
+      "materials_chemistry:crystal_structure",
+      "materials_chemistry:cuprates",
+      "materials_chemistry:pressure_doping",
+      "physics_mechanism:effective_hamiltonian",
+      "physics_mechanism:spin_fluctuation",
+      "physics_mechanism:strong_correlation",
+      "physics_mechanism:superconductivity",
+      "physics_mechanism:universality"
+    ],
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "cluster_distance": 0.0,
+    "confidence_bucket": "exploratory",
+    "descriptor_overlap": [
+      "doping",
+      "gap",
+      "superexchange"
+    ],
+    "empirical_p_value": 0.0435,
+    "fdr_q_value": 1.0,
+    "index_scores": {
+      "equation_descriptor": 0.3333,
+      "materials_property": 0.1667,
+      "mechanism_embedding": 0.8462,
+      "topic_citation": 0.0337
+    },
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.0435,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 1.0
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.0435,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 1.0
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.0444,
+        "mean_score": 0.4798,
+        "n": 44,
+        "null_percentile": 1.0
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.0435,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 1.0
+      },
+      "year_matched": {
+        "empirical_p_value": 0.0435,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 1.0
+      }
+    },
+    "materials_overlap": [
+      "layer"
+    ],
+    "mechanism_similarity": 0.8462,
+    "null_percentile": 1.0,
+    "rationale": "Topic distance is 0.97, cluster distance is 0.00, and shared mechanism tags include covalency, crystal structure, cuprates, pressure doping, effective hamiltonian. V2 index scores: topic=0.03, mechanism=0.85, descriptor=0.33, materials=0.17.",
+    "score": 0.7011,
+    "source_clusters": [
+      "ai_methods",
+      "evaluation",
+      "materials_chemistry",
+      "physics_mechanism"
+    ],
+    "source_id": "physical_review_x_15_021071_2025",
+    "target_clusters": [
+      "ai_methods",
+      "evaluation",
+      "materials_chemistry",
+      "physics_mechanism"
+    ],
+    "target_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+    "topic_distance": 0.973
+  },
+  "counter_evidence": [
+    "The local FDR estimate is high, so this should be treated as exploratory.",
+    "The pair is not very far in broad cluster space; novelty may be limited."
+  ],
+  "descriptor_table": {
+    "bridge_mechanisms": [
+      "covalency",
+      "crystal structure",
+      "cuprates",
+      "pressure doping",
+      "effective hamiltonian",
+      "spin fluctuation",
+      "strong correlation",
+      "superconductivity",
+      "universality"
+    ],
+    "descriptor_overlap": [
+      "doping",
+      "gap",
+      "superexchange"
+    ],
+    "materials_overlap": [
+      "layer"
+    ]
+  },
+  "pack_id": "evidence_pack_0001_physical_review_x_15_021071_2025__article_https_doi_org_10_1038_s41467_025_56883_x",
+  "retrieval_context": {
+    "equation_descriptor": [
+      {
+        "matched_terms": [
+          "gap",
+          "superexchange"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "The growth of T c from the single-layer to the trilayer compounds is here explained by the reduction of the charge transfer gap and, consequently, the growth of superexchange J as n increases.",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "doping"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "On the one hand, calculations based on the three- as a function of hole doping [57].",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "doping",
+          "superexchange"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "From these calcula- tions, we observe that the strength of superexchange and the covalency at optimal doping are the best descriptors for these trends.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      },
+      {
+        "matched_terms": [
+          "doping",
+          "superexchange"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "From these calcula- tions, we observe that the strength of superexchange and the covalency at optimal doping are the best descriptors for these trends.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      }
+    ],
+    "materials_property": [
+      {
+        "matched_terms": [
+          "layer"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "We shed light on the microscopic origin of many salient features of multilayer cuprates, in particular, the n dependence of their superconducting properties.",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "layer"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "PHYSICAL REVIEW X 15, 021071 (2025) Toward an Ab Initio Theory of High-Temperature Superconductors: A Study of Multilayer Cuprates Benjamin Bacq-Labreuil ,1,2,* Benjamin Lacasse ,1 A.-M.",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "layer"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "In the layer effect, order, using only the material structure as input.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      },
+      {
+        "matched_terms": [
+          "layer"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "Two of the clearest ones are the microscopic calculations that reproduce some of the best-known pressure effect and layer effect.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      }
+    ],
+    "mechanism_embedding": [
+      {
+        "matched_terms": [
+          "cuprates",
+          "superconductivity"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "A representative example is the putative correla- dependence of the DMET procedure on the DFT starting tion between the superexchange J and superconductivity in point, which leads to overly persistent antiferromagnetism cuprates.",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "cuprates",
+          "superconductivity"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "Tremblay ,1 David Se\u0301ne\u0301chal ,1 and Kristjan Haule 3 1 De\u0301partement de physique, Regroupement que\u0301be\u0301cois sur les mate\u0301riaux de pointe and Institut quantique, Universite\u0301 de Sherbrooke, 2500 Boulevard de l'Universite\u0301, Sherbrooke, Que\u0301bec J1K2R1, Canada 2 Universite\u0301 de Strasbourg, CNRS, Institut de Physique et Chimie des Mate\u0301riaux de Strasbourg, UMR 7504, F-67000 Strasbourg, France 3 Center for Materials Theory, Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08854, USA (Received 13 October 2024; revised 7 March 2025; accepted 7 April 2025; published 28 May 2025) Significant progress toward a theory of high-temperature superconductivity in cuprates has been ",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "cuprates",
+          "superconductivity"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "Since the discovery of high-temperature superconductivity in the Cuprate superconductors are layered perovskite compounds with cuprates almost 40 years ago, obtaining a microscopic description two-dimensional copper-oxygen planes separated by buffer layers of of the phenomenon has challenged theoretical materials science1,2.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      },
+      {
+        "matched_terms": [
+          "superconductivity"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "First, the temperature superconductivity in new materials.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      }
+    ],
+    "topic_citation": [
+      {
+        "matched_terms": [
+          "accepted",
+          "cuprates",
+          "materials",
+          "october",
+          "received"
+        ],
+        "paper_id": "physical_review_x_15_021071_2025",
+        "snippet": "Tremblay ,1 David Se\u0301ne\u0301chal ,1 and Kristjan Haule 3 1 De\u0301partement de physique, Regroupement que\u0301be\u0301cois sur les mate\u0301riaux de pointe and Institut quantique, Universite\u0301 de Sherbrooke, 2500 Boulevard de l'Universite\u0301, Sherbrooke, Que\u0301bec J1K2R1, Canada 2 Universite\u0301 de Strasbourg, CNRS, Institut de Physique et Chimie des Mate\u0301riaux de Strasbourg, UMR 7504, F-67000 Strasbourg, France 3 Center for Materials Theory, Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08854, USA (Received 13 October 2024; revised 7 March 2025; accepted 7 April 2025; published 28 May 2025) Significant progress toward a theory of high-temperature superconductivity in cuprates has been ",
+        "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+      },
+      {
+        "matched_terms": [
+          "accepted",
+          "cuprates",
+          "initio",
+          "october",
+          "received"
+        ],
+        "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+        "snippet": "Article https://doi.org/10.1038/s41467-025-56883-x Ab initio quantum many-body description of superconducting trends in the cuprates Received: 1 October 2024 Zhi-Hao Cui 1,6 , Junjie Yang1, Johannes T\u00f6lle 1, Hong-Zhou Ye 2, Shunyue Yuan 3, Huanchen Zhai1, Gunhee Park 3, Raehyun Kim 4, Accepted: 5 February 2025 Xing Zhang 1, Lin Lin 4,5, Timothy C.",
+        "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+      }
+    ]
+  },
+  "source_id": "physical_review_x_15_021071_2025",
+  "target_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+  "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: PHYSICAL REVIEW X 15, 021071 (2025)\nTarget system/paper: Article https://doi.org/10.1038/s41467-025-56883-x\nBridge mechanisms: covalency, crystal structure, cuprates, pressure doping, effective hamiltonian, spin fluctuation, strong correlation, superconductivity, universality\nDescriptor overlap: doping, gap, superexchange\nMaterials/property overlap: layer\nCalibration: p=0.0435, q=1.0, percentile=1.0, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+}

@@ -1,0 +1,156 @@
+{
+  "calibration": {
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "confidence_bucket": "exploratory",
+    "empirical_p_value": 0.1087,
+    "fdr_q_value": 1.0,
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.1087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9333
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.1087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9333
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.0889,
+        "mean_score": 0.4798,
+        "n": 44,
+        "null_percentile": 0.9545
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.1087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9333
+      },
+      "year_matched": {
+        "empirical_p_value": 0.1087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9333
+      }
+    },
+    "null_percentile": 0.9333
+  },
+  "candidate": {
+    "bridge_mechanisms": [
+      "ai_methods:agentic_systems",
+      "ai_methods:embedding_retrieval",
+      "ai_methods:hypothesis_validation",
+      "evaluation:baseline_comparison"
+    ],
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "cluster_distance": 0.3333,
+    "confidence_bucket": "exploratory",
+    "descriptor_overlap": [],
+    "empirical_p_value": 0.1087,
+    "fdr_q_value": 1.0,
+    "index_scores": {
+      "equation_descriptor": 0.0,
+      "materials_property": 0.0,
+      "mechanism_embedding": 0.5714,
+      "topic_citation": 0.0426
+    },
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.1087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9333
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.1087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9333
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.0889,
+        "mean_score": 0.4798,
+        "n": 44,
+        "null_percentile": 0.9545
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.1087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9333
+      },
+      "year_matched": {
+        "empirical_p_value": 0.1087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9333
+      }
+    },
+    "materials_overlap": [],
+    "mechanism_similarity": 0.5714,
+    "null_percentile": 0.9333,
+    "rationale": "Topic distance is 0.96, cluster distance is 0.33, and shared mechanism tags include agentic systems, embedding retrieval, hypothesis validation, baseline comparison. V2 index scores: topic=0.04, mechanism=0.57, descriptor=0.00, materials=0.00.",
+    "score": 0.5409,
+    "source_clusters": [
+      "ai_methods",
+      "evaluation"
+    ],
+    "source_id": "2409_04109v1",
+    "target_clusters": [
+      "ai_methods",
+      "evaluation",
+      "physics_mechanism"
+    ],
+    "target_id": "2606_23959v2",
+    "topic_distance": 0.9603
+  },
+  "counter_evidence": [
+    "No equation/descriptor overlap was found in the local text sample.",
+    "The local FDR estimate is high, so this should be treated as exploratory."
+  ],
+  "descriptor_table": {
+    "bridge_mechanisms": [
+      "agentic systems",
+      "embedding retrieval",
+      "hypothesis validation",
+      "baseline comparison"
+    ],
+    "descriptor_overlap": [],
+    "materials_overlap": []
+  },
+  "pack_id": "evidence_pack_0004_2409_04109v1__2606_23959v2",
+  "retrieval_context": {
+    "equation_descriptor": [],
+    "materials_property": [],
+    "mechanism_embedding": [],
+    "topic_citation": [
+      {
+        "matched_terms": [
+          "language",
+          "new",
+          "researchers",
+          "very"
+        ],
+        "paper_id": "2409_04109v1",
+        "snippet": "A Large-Scale Human Study with 100+ NLP Researchers Chenglei Si, Diyi Yang, Tatsunori Hashimoto Stanford University arXiv:2409.04109v1 [cs.CL] 6 Sep 2024 {clsi, diyiy, thashim}@stanford.edu Abstract Recent advancements in large language models (LLMs) have sparked optimism about their potential to accelerate scientific discovery, with a growing number of works proposing research agents that autonomously generate and validate new ideas.",
+        "title": "Can LLMs Generate Novel Research Ideas?"
+      },
+      {
+        "matched_terms": [
+          "between",
+          "language",
+          "new"
+        ],
+        "paper_id": "2606_23959v2",
+        "snippet": "At the same time, the growth of new resources related to formalization has increased the need for tools that enable efficient and reliable navigation between mathemat- ical \u2018languages\u2019 (e.g., from Lean to natural language).",
+        "title": "Does My Embedding Reflect That A = B? Evaluating"
+      }
+    ]
+  },
+  "source_id": "2409_04109v1",
+  "target_id": "2606_23959v2",
+  "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: Can LLMs Generate Novel Research Ideas?\nTarget system/paper: Does My Embedding Reflect That A = B? Evaluating\nBridge mechanisms: agentic systems, embedding retrieval, hypothesis validation, baseline comparison\nDescriptor overlap: none found\nMaterials/property overlap: none found\nCalibration: p=0.1087, q=1.0, percentile=0.9333, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+}

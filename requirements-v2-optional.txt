@@ -1,0 +1,5 @@
+# Optional dependencies for real v2 neural fine-tuning and dense retrieval.
+# The runnable local pipeline does not require these.
+sentence-transformers>=3.0
+torch>=2.2
+faiss-cpu>=1.8

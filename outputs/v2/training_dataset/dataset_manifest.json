@@ -1,0 +1,26 @@
+{
+  "dataset_version": "v2.0",
+  "evidence_status": {
+    "expert_labeled": 5,
+    "weak_model_generated": 45
+  },
+  "files": {
+    "test": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/training_dataset/test.jsonl",
+    "train": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/training_dataset/train.jsonl",
+    "validation": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/outputs/v2/training_dataset/validation.jsonl"
+  },
+  "label_schema": "/Users/stanley/Multiagent AI for Physics/ai model for physics research/config/label_schema.json",
+  "labels": {
+    "adjacent_not_same": 1,
+    "hard_negative": 1,
+    "same_physics": 3,
+    "weak_same_physics_candidate": 45
+  },
+  "rows": 50,
+  "splits": {
+    "test": 5,
+    "train": 44,
+    "validation": 1
+  },
+  "training_note": "Use train.jsonl for contrastive fine-tuning, validation.jsonl for model selection, and test.jsonl only for final retrieval/hard-negative reporting."
+}

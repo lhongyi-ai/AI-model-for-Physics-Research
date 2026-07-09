@@ -1,0 +1,155 @@
+{
+  "calibration": {
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "confidence_bucket": "exploratory",
+    "empirical_p_value": 0.087,
+    "fdr_q_value": 1.0,
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9556
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9556
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.0667,
+        "mean_score": 0.4798,
+        "n": 44,
+        "null_percentile": 0.9773
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9556
+      },
+      "year_matched": {
+        "empirical_p_value": 0.087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9556
+      }
+    },
+    "null_percentile": 0.9556
+  },
+  "candidate": {
+    "bridge_mechanisms": [
+      "ai_methods:embedding_retrieval",
+      "ai_methods:hypothesis_validation",
+      "evaluation:baseline_comparison"
+    ],
+    "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+    "cluster_distance": 0.3333,
+    "confidence_bucket": "exploratory",
+    "descriptor_overlap": [],
+    "empirical_p_value": 0.087,
+    "fdr_q_value": 1.0,
+    "index_scores": {
+      "equation_descriptor": 0.0,
+      "materials_property": 0.0,
+      "mechanism_embedding": 0.6,
+      "topic_citation": 0.0426
+    },
+    "matched_nulls": {
+      "all_pairs": {
+        "empirical_p_value": 0.087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9556
+      },
+      "cluster_matched": {
+        "empirical_p_value": 0.087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9556
+      },
+      "topic_far_random": {
+        "empirical_p_value": 0.0667,
+        "mean_score": 0.4798,
+        "n": 44,
+        "null_percentile": 0.9773
+      },
+      "topic_near_hard_negative": {
+        "empirical_p_value": 0.087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9556
+      },
+      "year_matched": {
+        "empirical_p_value": 0.087,
+        "mean_score": 0.482,
+        "n": 45,
+        "null_percentile": 0.9556
+      }
+    },
+    "materials_overlap": [],
+    "mechanism_similarity": 0.6,
+    "null_percentile": 0.9556,
+    "rationale": "Topic distance is 0.94, cluster distance is 0.33, and shared mechanism tags include embedding retrieval, hypothesis validation, baseline comparison. V2 index scores: topic=0.04, mechanism=0.60, descriptor=0.00, materials=0.00.",
+    "score": 0.5439,
+    "source_clusters": [
+      "ai_methods",
+      "evaluation"
+    ],
+    "source_id": "2408_09574v1",
+    "target_clusters": [
+      "ai_methods",
+      "evaluation",
+      "physics_mechanism"
+    ],
+    "target_id": "2606_23959v2",
+    "topic_distance": 0.9444
+  },
+  "counter_evidence": [
+    "No equation/descriptor overlap was found in the local text sample.",
+    "The local FDR estimate is high, so this should be treated as exploratory."
+  ],
+  "descriptor_table": {
+    "bridge_mechanisms": [
+      "embedding retrieval",
+      "hypothesis validation",
+      "baseline comparison"
+    ],
+    "descriptor_overlap": [],
+    "materials_overlap": []
+  },
+  "pack_id": "evidence_pack_0003_2408_09574v1__2606_23959v2",
+  "retrieval_context": {
+    "equation_descriptor": [],
+    "materials_property": [],
+    "mechanism_embedding": [],
+    "topic_citation": [
+      {
+        "matched_terms": [
+          "efficient",
+          "embedding",
+          "retrieval",
+          "text"
+        ],
+        "paper_id": "2408_09574v1",
+        "snippet": "Central to effective NLP applications is the text embedding model, which converts text into dense vector representations for efficient in- formation retrieval and semantic analysis.",
+        "title": "PhysBERT: A Text Embedding Model for Physics Scientific Literature"
+      },
+      {
+        "matched_terms": [
+          "language",
+          "natural",
+          "retrieval",
+          "tasks"
+        ],
+        "paper_id": "2606_23959v2",
+        "snippet": "Our experiments demonstrate that this leads to improvements not only on informal-formal retrieval tasks but also on MELD, which only contains natural language statements.",
+        "title": "Does My Embedding Reflect That A = B? Evaluating"
+      }
+    ]
+  },
+  "source_id": "2408_09574v1",
+  "target_id": "2606_23959v2",
+  "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: PhysBERT: A Text Embedding Model for Physics Scientific Literature\nTarget system/paper: Does My Embedding Reflect That A = B? Evaluating\nBridge mechanisms: embedding retrieval, hypothesis validation, baseline comparison\nDescriptor overlap: none found\nMaterials/property overlap: none found\nCalibration: p=0.087, q=1.0, percentile=0.9556, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+}

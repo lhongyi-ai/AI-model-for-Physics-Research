@@ -1,0 +1,973 @@
+[
+  {
+    "calibration": {
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "confidence_bucket": "exploratory",
+      "empirical_p_value": 0.0435,
+      "fdr_q_value": 1.0,
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.0435,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 1.0
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.0435,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 1.0
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.0444,
+          "mean_score": 0.4798,
+          "n": 44,
+          "null_percentile": 1.0
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.0435,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 1.0
+        },
+        "year_matched": {
+          "empirical_p_value": 0.0435,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 1.0
+        }
+      },
+      "null_percentile": 1.0
+    },
+    "candidate": {
+      "bridge_mechanisms": [
+        "materials_chemistry:covalency",
+        "materials_chemistry:crystal_structure",
+        "materials_chemistry:cuprates",
+        "materials_chemistry:pressure_doping",
+        "physics_mechanism:effective_hamiltonian",
+        "physics_mechanism:spin_fluctuation",
+        "physics_mechanism:strong_correlation",
+        "physics_mechanism:superconductivity",
+        "physics_mechanism:universality"
+      ],
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "cluster_distance": 0.0,
+      "confidence_bucket": "exploratory",
+      "descriptor_overlap": [
+        "doping",
+        "gap",
+        "superexchange"
+      ],
+      "empirical_p_value": 0.0435,
+      "fdr_q_value": 1.0,
+      "index_scores": {
+        "equation_descriptor": 0.3333,
+        "materials_property": 0.1667,
+        "mechanism_embedding": 0.8462,
+        "topic_citation": 0.0337
+      },
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.0435,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 1.0
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.0435,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 1.0
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.0444,
+          "mean_score": 0.4798,
+          "n": 44,
+          "null_percentile": 1.0
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.0435,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 1.0
+        },
+        "year_matched": {
+          "empirical_p_value": 0.0435,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 1.0
+        }
+      },
+      "materials_overlap": [
+        "layer"
+      ],
+      "mechanism_similarity": 0.8462,
+      "null_percentile": 1.0,
+      "rationale": "Topic distance is 0.97, cluster distance is 0.00, and shared mechanism tags include covalency, crystal structure, cuprates, pressure doping, effective hamiltonian. V2 index scores: topic=0.03, mechanism=0.85, descriptor=0.33, materials=0.17.",
+      "score": 0.7011,
+      "source_clusters": [
+        "ai_methods",
+        "evaluation",
+        "materials_chemistry",
+        "physics_mechanism"
+      ],
+      "source_id": "physical_review_x_15_021071_2025",
+      "target_clusters": [
+        "ai_methods",
+        "evaluation",
+        "materials_chemistry",
+        "physics_mechanism"
+      ],
+      "target_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+      "topic_distance": 0.973
+    },
+    "counter_evidence": [
+      "The local FDR estimate is high, so this should be treated as exploratory.",
+      "The pair is not very far in broad cluster space; novelty may be limited."
+    ],
+    "descriptor_table": {
+      "bridge_mechanisms": [
+        "covalency",
+        "crystal structure",
+        "cuprates",
+        "pressure doping",
+        "effective hamiltonian",
+        "spin fluctuation",
+        "strong correlation",
+        "superconductivity",
+        "universality"
+      ],
+      "descriptor_overlap": [
+        "doping",
+        "gap",
+        "superexchange"
+      ],
+      "materials_overlap": [
+        "layer"
+      ]
+    },
+    "pack_id": "evidence_pack_0001_physical_review_x_15_021071_2025__article_https_doi_org_10_1038_s41467_025_56883_x",
+    "retrieval_context": {
+      "equation_descriptor": [
+        {
+          "matched_terms": [
+            "gap",
+            "superexchange"
+          ],
+          "paper_id": "physical_review_x_15_021071_2025",
+          "snippet": "The growth of T c from the single-layer to the trilayer compounds is here explained by the reduction of the charge transfer gap and, consequently, the growth of superexchange J as n increases.",
+          "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+        },
+        {
+          "matched_terms": [
+            "doping"
+          ],
+          "paper_id": "physical_review_x_15_021071_2025",
+          "snippet": "On the one hand, calculations based on the three- as a function of hole doping [57].",
+          "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+        },
+        {
+          "matched_terms": [
+            "doping",
+            "superexchange"
+          ],
+          "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+          "snippet": "From these calcula- tions, we observe that the strength of superexchange and the covalency at optimal doping are the best descriptors for these trends.",
+          "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+        },
+        {
+          "matched_terms": [
+            "doping",
+            "superexchange"
+          ],
+          "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+          "snippet": "From these calcula- tions, we observe that the strength of superexchange and the covalency at optimal doping are the best descriptors for these trends.",
+          "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+        }
+      ],
+      "materials_property": [
+        {
+          "matched_terms": [
+            "layer"
+          ],
+          "paper_id": "physical_review_x_15_021071_2025",
+          "snippet": "We shed light on the microscopic origin of many salient features of multilayer cuprates, in particular, the n dependence of their superconducting properties.",
+          "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+        },
+        {
+          "matched_terms": [
+            "layer"
+          ],
+          "paper_id": "physical_review_x_15_021071_2025",
+          "snippet": "PHYSICAL REVIEW X 15, 021071 (2025) Toward an Ab Initio Theory of High-Temperature Superconductors: A Study of Multilayer Cuprates Benjamin Bacq-Labreuil ,1,2,* Benjamin Lacasse ,1 A.-M.",
+          "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+        },
+        {
+          "matched_terms": [
+            "layer"
+          ],
+          "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+          "snippet": "In the layer effect, order, using only the material structure as input.",
+          "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+        },
+        {
+          "matched_terms": [
+            "layer"
+          ],
+          "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+          "snippet": "Two of the clearest ones are the microscopic calculations that reproduce some of the best-known pressure effect and layer effect.",
+          "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+        }
+      ],
+      "mechanism_embedding": [
+        {
+          "matched_terms": [
+            "cuprates",
+            "superconductivity"
+          ],
+          "paper_id": "physical_review_x_15_021071_2025",
+          "snippet": "A representative example is the putative correla- dependence of the DMET procedure on the DFT starting tion between the superexchange J and superconductivity in point, which leads to overly persistent antiferromagnetism cuprates.",
+          "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+        },
+        {
+          "matched_terms": [
+            "cuprates",
+            "superconductivity"
+          ],
+          "paper_id": "physical_review_x_15_021071_2025",
+          "snippet": "Tremblay ,1 David Se\u0301ne\u0301chal ,1 and Kristjan Haule 3 1 De\u0301partement de physique, Regroupement que\u0301be\u0301cois sur les mate\u0301riaux de pointe and Institut quantique, Universite\u0301 de Sherbrooke, 2500 Boulevard de l'Universite\u0301, Sherbrooke, Que\u0301bec J1K2R1, Canada 2 Universite\u0301 de Strasbourg, CNRS, Institut de Physique et Chimie des Mate\u0301riaux de Strasbourg, UMR 7504, F-67000 Strasbourg, France 3 Center for Materials Theory, Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08854, USA (Received 13 October 2024; revised 7 March 2025; accepted 7 April 2025; published 28 May 2025) Significant progress toward a theory of high-temperature superconductivity in cuprates has been ",
+          "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+        },
+        {
+          "matched_terms": [
+            "cuprates",
+            "superconductivity"
+          ],
+          "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+          "snippet": "Since the discovery of high-temperature superconductivity in the Cuprate superconductors are layered perovskite compounds with cuprates almost 40 years ago, obtaining a microscopic description two-dimensional copper-oxygen planes separated by buffer layers of of the phenomenon has challenged theoretical materials science1,2.",
+          "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+        },
+        {
+          "matched_terms": [
+            "superconductivity"
+          ],
+          "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+          "snippet": "First, the temperature superconductivity in new materials.",
+          "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+        }
+      ],
+      "topic_citation": [
+        {
+          "matched_terms": [
+            "accepted",
+            "cuprates",
+            "materials",
+            "october",
+            "received"
+          ],
+          "paper_id": "physical_review_x_15_021071_2025",
+          "snippet": "Tremblay ,1 David Se\u0301ne\u0301chal ,1 and Kristjan Haule 3 1 De\u0301partement de physique, Regroupement que\u0301be\u0301cois sur les mate\u0301riaux de pointe and Institut quantique, Universite\u0301 de Sherbrooke, 2500 Boulevard de l'Universite\u0301, Sherbrooke, Que\u0301bec J1K2R1, Canada 2 Universite\u0301 de Strasbourg, CNRS, Institut de Physique et Chimie des Mate\u0301riaux de Strasbourg, UMR 7504, F-67000 Strasbourg, France 3 Center for Materials Theory, Department of Physics and Astronomy, Rutgers University, Piscataway, New Jersey 08854, USA (Received 13 October 2024; revised 7 March 2025; accepted 7 April 2025; published 28 May 2025) Significant progress toward a theory of high-temperature superconductivity in cuprates has been ",
+          "title": "PHYSICAL REVIEW X 15, 021071 (2025)"
+        },
+        {
+          "matched_terms": [
+            "accepted",
+            "cuprates",
+            "initio",
+            "october",
+            "received"
+          ],
+          "paper_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+          "snippet": "Article https://doi.org/10.1038/s41467-025-56883-x Ab initio quantum many-body description of superconducting trends in the cuprates Received: 1 October 2024 Zhi-Hao Cui 1,6 , Junjie Yang1, Johannes T\u00f6lle 1, Hong-Zhou Ye 2, Shunyue Yuan 3, Huanchen Zhai1, Gunhee Park 3, Raehyun Kim 4, Accepted: 5 February 2025 Xing Zhang 1, Lin Lin 4,5, Timothy C.",
+          "title": "Article https://doi.org/10.1038/s41467-025-56883-x"
+        }
+      ]
+    },
+    "source_id": "physical_review_x_15_021071_2025",
+    "target_id": "article_https_doi_org_10_1038_s41467_025_56883_x",
+    "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: PHYSICAL REVIEW X 15, 021071 (2025)\nTarget system/paper: Article https://doi.org/10.1038/s41467-025-56883-x\nBridge mechanisms: covalency, crystal structure, cuprates, pressure doping, effective hamiltonian, spin fluctuation, strong correlation, superconductivity, universality\nDescriptor overlap: doping, gap, superexchange\nMaterials/property overlap: layer\nCalibration: p=0.0435, q=1.0, percentile=1.0, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+  },
+  {
+    "calibration": {
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "confidence_bucket": "exploratory",
+      "empirical_p_value": 0.0652,
+      "fdr_q_value": 1.0,
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        },
+        "year_matched": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        }
+      },
+      "null_percentile": 0.9778
+    },
+    "candidate": {
+      "bridge_mechanisms": [
+        "ai_methods:agentic_systems",
+        "ai_methods:embedding_retrieval",
+        "ai_methods:hypothesis_validation",
+        "evaluation:baseline_comparison",
+        "evaluation:execution_gap",
+        "evaluation:human_review"
+      ],
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "cluster_distance": 0.0,
+      "confidence_bucket": "exploratory",
+      "descriptor_overlap": [],
+      "empirical_p_value": 0.0652,
+      "fdr_q_value": 1.0,
+      "index_scores": {
+        "equation_descriptor": 0.0,
+        "materials_property": 0.0,
+        "mechanism_embedding": 1.0,
+        "topic_citation": 0.1474
+      },
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        },
+        "year_matched": {
+          "empirical_p_value": 0.0652,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9778
+        }
+      },
+      "materials_overlap": [],
+      "mechanism_similarity": 1.0,
+      "null_percentile": 0.9778,
+      "rationale": "Topic distance is 0.79, cluster distance is 0.00, and shared mechanism tags include agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap. V2 index scores: topic=0.15, mechanism=1.00, descriptor=0.00, materials=0.00.",
+      "score": 0.5758,
+      "source_clusters": [
+        "ai_methods",
+        "evaluation"
+      ],
+      "source_id": "2409_04109v1",
+      "target_clusters": [
+        "ai_methods",
+        "evaluation"
+      ],
+      "target_id": "2506_20803v1",
+      "topic_distance": 0.7879
+    },
+    "counter_evidence": [
+      "No equation/descriptor overlap was found in the local text sample.",
+      "The local FDR estimate is high, so this should be treated as exploratory.",
+      "The pair is not very far in broad cluster space; novelty may be limited."
+    ],
+    "descriptor_table": {
+      "bridge_mechanisms": [
+        "agentic systems",
+        "embedding retrieval",
+        "hypothesis validation",
+        "baseline comparison",
+        "execution gap",
+        "human review"
+      ],
+      "descriptor_overlap": [],
+      "materials_overlap": []
+    },
+    "pack_id": "evidence_pack_0002_2409_04109v1__2506_20803v1",
+    "retrieval_context": {
+      "equation_descriptor": [],
+      "materials_property": [],
+      "mechanism_embedding": [
+        {
+          "matched_terms": [
+            "human review"
+          ],
+          "paper_id": "2409_04109v1",
+          "snippet": "We release our agent implementation and all human review scores at: https://github.com/NoviScl/AI-Researcher.",
+          "title": "Can LLMs Generate Novel Research Ideas?"
+        },
+        {
+          "matched_terms": [
+            "execution gap"
+          ],
+          "paper_id": "2506_20803v1",
+          "snippet": "Despite the significantly higher pre-execution ideation scores from LLMs, the huge ideation-execution gap leads to a flip in the rankings between LLMs and humans.",
+          "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+        },
+        {
+          "matched_terms": [
+            "execution gap"
+          ],
+          "paper_id": "2506_20803v1",
+          "snippet": "In contrast, human expert ideas only incur small drops from the ideation evaluation to the execution evaluation, significantly smaller than the ideation-execution gap of LLM-generated ideas (p < 0.05; Figure 2).",
+          "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+        }
+      ],
+      "topic_citation": [
+        {
+          "matched_terms": [
+            "being",
+            "expert",
+            "generate",
+            "idea",
+            "ideas",
+            "ideation",
+            "judged",
+            "llm",
+            "llm-generated",
+            "more",
+            "nlp",
+            "novel",
+            "over",
+            "recruiting",
+            "research",
+            "researchers",
+            "than"
+          ],
+          "paper_id": "2409_04109v1",
+          "snippet": "By recruiting over 100 NLP researchers to write novel ideas and blind reviews of both LLM and human ideas, we obtain the first statistically significant conclusion on current LLM capabilities for research ideation: we find LLM-generated ideas are judged as more novel (p < 0.05) than human expert ideas while being judged slightly weaker on feasibility.",
+          "title": "Can LLMs Generate Novel Research Ideas?"
+        },
+        {
+          "matched_terms": [
+            "expert",
+            "generate",
+            "idea",
+            "ideas",
+            "judged",
+            "llm",
+            "llm-generated",
+            "more",
+            "novel",
+            "process",
+            "research",
+            "than"
+          ],
+          "paper_id": "2506_20803v1",
+          "snippet": "A key capability for this process is the ability to generate novel research ideas, and prior studies have found settings in which LLM-generated research ideas were judged as more novel than human-expert ideas.",
+          "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+        }
+      ]
+    },
+    "source_id": "2409_04109v1",
+    "target_id": "2506_20803v1",
+    "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: Can LLMs Generate Novel Research Ideas?\nTarget system/paper: The Ideation\u2013Execution Gap: Execution Outcomes\nBridge mechanisms: agentic systems, embedding retrieval, hypothesis validation, baseline comparison, execution gap, human review\nDescriptor overlap: none found\nMaterials/property overlap: none found\nCalibration: p=0.0652, q=1.0, percentile=0.9778, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+  },
+  {
+    "calibration": {
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "confidence_bucket": "exploratory",
+      "empirical_p_value": 0.087,
+      "fdr_q_value": 1.0,
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9556
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9556
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.0667,
+          "mean_score": 0.4798,
+          "n": 44,
+          "null_percentile": 0.9773
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9556
+        },
+        "year_matched": {
+          "empirical_p_value": 0.087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9556
+        }
+      },
+      "null_percentile": 0.9556
+    },
+    "candidate": {
+      "bridge_mechanisms": [
+        "ai_methods:embedding_retrieval",
+        "ai_methods:hypothesis_validation",
+        "evaluation:baseline_comparison"
+      ],
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "cluster_distance": 0.3333,
+      "confidence_bucket": "exploratory",
+      "descriptor_overlap": [],
+      "empirical_p_value": 0.087,
+      "fdr_q_value": 1.0,
+      "index_scores": {
+        "equation_descriptor": 0.0,
+        "materials_property": 0.0,
+        "mechanism_embedding": 0.6,
+        "topic_citation": 0.0426
+      },
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9556
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9556
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.0667,
+          "mean_score": 0.4798,
+          "n": 44,
+          "null_percentile": 0.9773
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9556
+        },
+        "year_matched": {
+          "empirical_p_value": 0.087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9556
+        }
+      },
+      "materials_overlap": [],
+      "mechanism_similarity": 0.6,
+      "null_percentile": 0.9556,
+      "rationale": "Topic distance is 0.94, cluster distance is 0.33, and shared mechanism tags include embedding retrieval, hypothesis validation, baseline comparison. V2 index scores: topic=0.04, mechanism=0.60, descriptor=0.00, materials=0.00.",
+      "score": 0.5439,
+      "source_clusters": [
+        "ai_methods",
+        "evaluation"
+      ],
+      "source_id": "2408_09574v1",
+      "target_clusters": [
+        "ai_methods",
+        "evaluation",
+        "physics_mechanism"
+      ],
+      "target_id": "2606_23959v2",
+      "topic_distance": 0.9444
+    },
+    "counter_evidence": [
+      "No equation/descriptor overlap was found in the local text sample.",
+      "The local FDR estimate is high, so this should be treated as exploratory."
+    ],
+    "descriptor_table": {
+      "bridge_mechanisms": [
+        "embedding retrieval",
+        "hypothesis validation",
+        "baseline comparison"
+      ],
+      "descriptor_overlap": [],
+      "materials_overlap": []
+    },
+    "pack_id": "evidence_pack_0003_2408_09574v1__2606_23959v2",
+    "retrieval_context": {
+      "equation_descriptor": [],
+      "materials_property": [],
+      "mechanism_embedding": [],
+      "topic_citation": [
+        {
+          "matched_terms": [
+            "efficient",
+            "embedding",
+            "retrieval",
+            "text"
+          ],
+          "paper_id": "2408_09574v1",
+          "snippet": "Central to effective NLP applications is the text embedding model, which converts text into dense vector representations for efficient in- formation retrieval and semantic analysis.",
+          "title": "PhysBERT: A Text Embedding Model for Physics Scientific Literature"
+        },
+        {
+          "matched_terms": [
+            "language",
+            "natural",
+            "retrieval",
+            "tasks"
+          ],
+          "paper_id": "2606_23959v2",
+          "snippet": "Our experiments demonstrate that this leads to improvements not only on informal-formal retrieval tasks but also on MELD, which only contains natural language statements.",
+          "title": "Does My Embedding Reflect That A = B? Evaluating"
+        }
+      ]
+    },
+    "source_id": "2408_09574v1",
+    "target_id": "2606_23959v2",
+    "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: PhysBERT: A Text Embedding Model for Physics Scientific Literature\nTarget system/paper: Does My Embedding Reflect That A = B? Evaluating\nBridge mechanisms: embedding retrieval, hypothesis validation, baseline comparison\nDescriptor overlap: none found\nMaterials/property overlap: none found\nCalibration: p=0.087, q=1.0, percentile=0.9556, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+  },
+  {
+    "calibration": {
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "confidence_bucket": "exploratory",
+      "empirical_p_value": 0.1087,
+      "fdr_q_value": 1.0,
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.1087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9333
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.1087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9333
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.0889,
+          "mean_score": 0.4798,
+          "n": 44,
+          "null_percentile": 0.9545
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.1087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9333
+        },
+        "year_matched": {
+          "empirical_p_value": 0.1087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9333
+        }
+      },
+      "null_percentile": 0.9333
+    },
+    "candidate": {
+      "bridge_mechanisms": [
+        "ai_methods:agentic_systems",
+        "ai_methods:embedding_retrieval",
+        "ai_methods:hypothesis_validation",
+        "evaluation:baseline_comparison"
+      ],
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "cluster_distance": 0.3333,
+      "confidence_bucket": "exploratory",
+      "descriptor_overlap": [],
+      "empirical_p_value": 0.1087,
+      "fdr_q_value": 1.0,
+      "index_scores": {
+        "equation_descriptor": 0.0,
+        "materials_property": 0.0,
+        "mechanism_embedding": 0.5714,
+        "topic_citation": 0.0426
+      },
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.1087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9333
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.1087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9333
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.0889,
+          "mean_score": 0.4798,
+          "n": 44,
+          "null_percentile": 0.9545
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.1087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9333
+        },
+        "year_matched": {
+          "empirical_p_value": 0.1087,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9333
+        }
+      },
+      "materials_overlap": [],
+      "mechanism_similarity": 0.5714,
+      "null_percentile": 0.9333,
+      "rationale": "Topic distance is 0.96, cluster distance is 0.33, and shared mechanism tags include agentic systems, embedding retrieval, hypothesis validation, baseline comparison. V2 index scores: topic=0.04, mechanism=0.57, descriptor=0.00, materials=0.00.",
+      "score": 0.5409,
+      "source_clusters": [
+        "ai_methods",
+        "evaluation"
+      ],
+      "source_id": "2409_04109v1",
+      "target_clusters": [
+        "ai_methods",
+        "evaluation",
+        "physics_mechanism"
+      ],
+      "target_id": "2606_23959v2",
+      "topic_distance": 0.9603
+    },
+    "counter_evidence": [
+      "No equation/descriptor overlap was found in the local text sample.",
+      "The local FDR estimate is high, so this should be treated as exploratory."
+    ],
+    "descriptor_table": {
+      "bridge_mechanisms": [
+        "agentic systems",
+        "embedding retrieval",
+        "hypothesis validation",
+        "baseline comparison"
+      ],
+      "descriptor_overlap": [],
+      "materials_overlap": []
+    },
+    "pack_id": "evidence_pack_0004_2409_04109v1__2606_23959v2",
+    "retrieval_context": {
+      "equation_descriptor": [],
+      "materials_property": [],
+      "mechanism_embedding": [],
+      "topic_citation": [
+        {
+          "matched_terms": [
+            "language",
+            "new",
+            "researchers",
+            "very"
+          ],
+          "paper_id": "2409_04109v1",
+          "snippet": "A Large-Scale Human Study with 100+ NLP Researchers Chenglei Si, Diyi Yang, Tatsunori Hashimoto Stanford University arXiv:2409.04109v1 [cs.CL] 6 Sep 2024 {clsi, diyiy, thashim}@stanford.edu Abstract Recent advancements in large language models (LLMs) have sparked optimism about their potential to accelerate scientific discovery, with a growing number of works proposing research agents that autonomously generate and validate new ideas.",
+          "title": "Can LLMs Generate Novel Research Ideas?"
+        },
+        {
+          "matched_terms": [
+            "between",
+            "language",
+            "new"
+          ],
+          "paper_id": "2606_23959v2",
+          "snippet": "At the same time, the growth of new resources related to formalization has increased the need for tools that enable efficient and reliable navigation between mathemat- ical \u2018languages\u2019 (e.g., from Lean to natural language).",
+          "title": "Does My Embedding Reflect That A = B? Evaluating"
+        }
+      ]
+    },
+    "source_id": "2409_04109v1",
+    "target_id": "2606_23959v2",
+    "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: Can LLMs Generate Novel Research Ideas?\nTarget system/paper: Does My Embedding Reflect That A = B? Evaluating\nBridge mechanisms: agentic systems, embedding retrieval, hypothesis validation, baseline comparison\nDescriptor overlap: none found\nMaterials/property overlap: none found\nCalibration: p=0.1087, q=1.0, percentile=0.9333, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+  },
+  {
+    "calibration": {
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "confidence_bucket": "exploratory",
+      "empirical_p_value": 0.1304,
+      "fdr_q_value": 1.0,
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.1304,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9111
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.1304,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9111
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.1111,
+          "mean_score": 0.4798,
+          "n": 44,
+          "null_percentile": 0.9318
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.1304,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9111
+        },
+        "year_matched": {
+          "empirical_p_value": 0.1304,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9111
+        }
+      },
+      "null_percentile": 0.9111
+    },
+    "candidate": {
+      "bridge_mechanisms": [
+        "ai_methods:agentic_systems",
+        "ai_methods:embedding_retrieval",
+        "ai_methods:hypothesis_validation",
+        "evaluation:baseline_comparison"
+      ],
+      "calibration_note": "Empirical calibration compares the candidate score against local null backgrounds. V2 records all-pair, year-matched, cluster-matched, topic-far, and topic-near hard-negative nulls; large-corpus experiments should replace these local samples with many random seeds.",
+      "cluster_distance": 0.3333,
+      "confidence_bucket": "exploratory",
+      "descriptor_overlap": [],
+      "empirical_p_value": 0.1304,
+      "fdr_q_value": 1.0,
+      "index_scores": {
+        "equation_descriptor": 0.0,
+        "materials_property": 0.0,
+        "mechanism_embedding": 0.5714,
+        "topic_citation": 0.0428
+      },
+      "matched_nulls": {
+        "all_pairs": {
+          "empirical_p_value": 0.1304,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9111
+        },
+        "cluster_matched": {
+          "empirical_p_value": 0.1304,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9111
+        },
+        "topic_far_random": {
+          "empirical_p_value": 0.1111,
+          "mean_score": 0.4798,
+          "n": 44,
+          "null_percentile": 0.9318
+        },
+        "topic_near_hard_negative": {
+          "empirical_p_value": 0.1304,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9111
+        },
+        "year_matched": {
+          "empirical_p_value": 0.1304,
+          "mean_score": 0.482,
+          "n": 45,
+          "null_percentile": 0.9111
+        }
+      },
+      "materials_overlap": [],
+      "mechanism_similarity": 0.5714,
+      "null_percentile": 0.9111,
+      "rationale": "Topic distance is 0.95, cluster distance is 0.33, and shared mechanism tags include agentic systems, embedding retrieval, hypothesis validation, baseline comparison. V2 index scores: topic=0.04, mechanism=0.57, descriptor=0.00, materials=0.00.",
+      "score": 0.5362,
+      "source_clusters": [
+        "ai_methods",
+        "evaluation"
+      ],
+      "source_id": "2506_20803v1",
+      "target_clusters": [
+        "ai_methods",
+        "evaluation",
+        "physics_mechanism"
+      ],
+      "target_id": "2606_23959v2",
+      "topic_distance": 0.947
+    },
+    "counter_evidence": [
+      "No equation/descriptor overlap was found in the local text sample.",
+      "The local FDR estimate is high, so this should be treated as exploratory."
+    ],
+    "descriptor_table": {
+      "bridge_mechanisms": [
+        "agentic systems",
+        "embedding retrieval",
+        "hypothesis validation",
+        "baseline comparison"
+      ],
+      "descriptor_overlap": [],
+      "materials_overlap": []
+    },
+    "pack_id": "evidence_pack_0005_2506_20803v1__2606_23959v2",
+    "retrieval_context": {
+      "equation_descriptor": [],
+      "materials_property": [],
+      "mechanism_embedding": [
+        {
+          "matched_terms": [
+            "agentic systems"
+          ],
+          "paper_id": "2506_20803v1",
+          "snippet": "Recent efforts have built LLM-powered agentic systems to propose novel drug repurposing and treatment targets (Ghareeb et al., 2025, Gottweis et al., 2025), develop new efficient matrix multiplication algorithms and optimal constructs for open mathematical problems (Novikov et al., 2025), and end-to-end produce full research papers on AI topics (Lu et al., 2024, Yamada et al., 2025).",
+          "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+        }
+      ],
+      "topic_citation": [
+        {
+          "matched_terms": [
+            "after",
+            "between",
+            "same"
+          ],
+          "paper_id": "2506_20803v1",
+          "snippet": "Comparing the review scores of the same ideas before and after execution, the scores of the LLM-generated ideas decrease significantly more than expert-written ideas on all evaluation metrics (novelty, excitement, effectiveness, and overall; p < 0.05), closing the gap between LLM and human ideas observed at the ideation stage.",
+          "title": "The Ideation\u2013Execution Gap: Execution Outcomes"
+        },
+        {
+          "matched_terms": [
+            "experiments",
+            "language",
+            "not"
+          ],
+          "paper_id": "2606_23959v2",
+          "snippet": "Our experiments demonstrate that this leads to improvements not only on informal-formal retrieval tasks but also on MELD, which only contains natural language statements.",
+          "title": "Does My Embedding Reflect That A = B? Evaluating"
+        }
+      ]
+    },
+    "source_id": "2506_20803v1",
+    "target_id": "2606_23959v2",
+    "writer_prompt": "Write a hypothesis card from the evidence pack only. Do not invent evidence.\nSource system/paper: The Ideation\u2013Execution Gap: Execution Outcomes\nTarget system/paper: Does My Embedding Reflect That A = B? Evaluating\nBridge mechanisms: agentic systems, embedding retrieval, hypothesis validation, baseline comparison\nDescriptor overlap: none found\nMaterials/property overlap: none found\nCalibration: p=0.1304, q=1.0, percentile=0.9111, bucket=exploratory\nRequired sections: hypothesis, why novel, mechanism bridge, falsifiable prediction, validation experiment or calculation, risks, references."
+  }
+]

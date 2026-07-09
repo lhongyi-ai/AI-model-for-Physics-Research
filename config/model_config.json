@@ -1,0 +1,41 @@
+{
+  "project_name": "physics_same_mechanism_embedding",
+  "v1_status": "rule_based_pipeline_with_calibrated_filter",
+  "v2_status": "runnable_scaffold_with_label_schema_training_manifest_multi_index_rag_and_matched_null_review",
+  "v2_base_encoder": {
+    "preferred": "PhysBERT or BERT-base-size physics encoder",
+    "parameter_scale": "100M-150M",
+    "embedding_dimension": 768,
+    "reason": "Small enough to fine-tune locally or on a single research GPU, large enough to encode physics language."
+  },
+  "generator": {
+    "preferred": "external 7B-14B instruction model with RAG",
+    "train_from_scratch": false,
+    "reason": "The LLM should write and critique hypothesis cards; the new research value is the calibrated physics embedding/filter."
+  },
+  "training_objective": {
+    "type": "contrastive",
+    "positive_label": "same_physics",
+    "negative_label": "hard_negative",
+    "weak_label": "weak_same_physics_candidate",
+    "target": "topic-far but mechanism-near retrieval"
+  },
+  "retrieval_spaces": [
+    "topic_or_citation_space",
+    "mechanism_embedding_space",
+    "equation_or_descriptor_space",
+    "materials_property_space"
+  ],
+  "v2_outputs": {
+    "run_summary": "outputs/v2/v2_run_summary.json",
+    "training_dataset": "outputs/v2/training_dataset",
+    "model_training_manifest": "outputs/v2/model_training/training_manifest.json",
+    "indexes": "outputs/v2/indexes",
+    "evidence_packs": "outputs/v2/evidence_packs",
+    "review_queue": "outputs/v2/review_queue.jsonl"
+  },
+  "calibration": {
+    "v1": "all local paper pairs as null background",
+    "v2": "citation-, year-, and cluster-matched random pairings with FDR control"
+  }
+}

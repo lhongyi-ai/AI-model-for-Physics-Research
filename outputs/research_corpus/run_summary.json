@@ -1,0 +1,12 @@
+{
+  "bibtex_path": "zotero/references.bib",
+  "calibrated": true,
+  "candidates": 25,
+  "candidates_path": "outputs/research_corpus/candidates.jsonl",
+  "cards": 5,
+  "cards_dir": "outputs/research_corpus/cards",
+  "papers": 10,
+  "papers_path": "outputs/research_corpus/papers.jsonl",
+  "training_pairs": 30,
+  "training_pairs_path": "outputs/research_corpus/training_pairs.jsonl"
+}
